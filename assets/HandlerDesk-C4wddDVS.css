@@ -1,0 +1,1 @@
+.desk-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));align-items:start;gap:18px;display:grid}.desk-grid>*{min-width:0}.desk-grid select{width:100%;min-width:0}.desk-grid summary{min-height:36px;font-weight:600}.desk-grid .desk-record[data-current=true]{outline:2px solid var(--brand)}.desk-grid .btn{white-space:normal}
