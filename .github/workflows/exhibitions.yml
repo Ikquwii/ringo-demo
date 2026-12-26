@@ -25,13 +25,15 @@ jobs:
       - uses: actions/checkout@v7
       - name: Refresh public exhibitions
         if: github.event_name != 'push'
+        env:
+          ZOOPORTAL_EXPORT_URL: ${{ secrets.ZOOPORTAL_EXPORT_URL }}
         run: |
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/python" -m pip install --disable-pip-version-check beautifulsoup4==4.14.3
           "$RUNNER_TEMP/venv/bin/python" .github/sync/update.py pilot
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pilot/exhibitions.json
+          git add pilot/exhibitions.json pilot/rkf-results.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public exhibition data"
             git push origin HEAD:main
@@ -42,6 +44,7 @@ jobs:
           git archive HEAD | tar -x -C "$RUNNER_TEMP/site" --exclude=.github
           test -s "$RUNNER_TEMP/site/index.html"
           test -s "$RUNNER_TEMP/site/pilot/exhibitions.json"
+          test -s "$RUNNER_TEMP/site/pilot/rkf-results.json"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/site

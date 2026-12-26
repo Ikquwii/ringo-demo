@@ -7,15 +7,46 @@ import sys
 import rkf
 import pes
 import zoo
+import gkss
 
 def read(path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
+def write(path, data):
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    temp.replace(path)
+
+
+def load_snapshot(directory):
+    snapshot = read(directory / "exhibitions.json", {})
+    if snapshot.get("protocolFile"):
+        protocols = read(directory / snapshot["protocolFile"], {})
+        if not protocols or not all(item.get("results") for item in protocols.values()):
+            raise ValueError("Missing RKF protocols")
+        snapshot["rkf"].update(protocols)
+    return snapshot
+
+
+def publish(directory, report):
+    # Load the larger protocol archive only on the results and dog profile screens.
+    events = report["rkf"]
+    protocols = {key: event for key, event in events.items() if key.startswith("rkfshow-")}
+    if not protocols:
+        raise ValueError("No protocols to publish")
+    for event in protocols.values():
+        # The result rows already contain all the catalogue fields.
+        event.pop("participants", None)
+    report["protocolFile"] = "rkf-results.json"
+    report["rkf"] = {key: event for key, event in events.items() if key not in protocols}
+    write(directory / report["protocolFile"], protocols)
+    write(directory / "exhibitions.json", report)
+
+
 def main():
     directory = Path(sys.argv[1])
     directory.mkdir(parents=True, exist_ok=True)
-    file = directory / "exhibitions.json"
-    old = read(file, {})
+    old = load_snapshot(directory)
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     calendar = rkf.collect(old.get("rkf", {}))
     notices = pes.collect(old.get("pes", []))
@@ -24,6 +55,7 @@ def main():
         if event.get("registration"):
             bookings[key] = event["registration"]
     portal = zoo.collect(bookings, old.get("zoo", {}))
+    portal = gkss.collect(portal)
     for key, entry in portal.items():
         if key in calendar:
             for field in ("name", "city", "date"):
@@ -39,9 +71,7 @@ def main():
     print("RKF", len(calendar), "checked", checked, "PesIQ", len(notices),
           "Zooportal tables", sum(bool(x.get("schedule") or x.get("participants") or x.get("results")) for x in portal.values()))
     print("Results", sum(len(x.get("results", [])) for x in calendar.values()))
-    temp = file.with_suffix(".tmp")
-    temp.write_text(json.dumps(report, ensure_ascii=False, separators=(",", ":")))
-    temp.replace(file)
+    publish(directory, report)
 
 if __name__ == "__main__":
     main()

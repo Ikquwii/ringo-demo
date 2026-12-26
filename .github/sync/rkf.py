@@ -1,8 +1,11 @@
-"""Public RKF calendar and published Shiba breed protocols."""
+"""Public RKF calendar and published breed protocols."""
+import argparse
 import html
 import json
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -10,7 +13,7 @@ from urllib.request import Request, urlopen
 CALENDAR = "https://rkf.online/api/Exhibitions/exhibition/public"
 SHOWS = "https://lc.rkfshow.ru/RKF/ExhibitionResults/"
 # The breed page has no exhibition header. Use the verified RINGO show IDs.
-SHIBA_SHOWS = {
+PROTOCOL_SHOWS = {
     115: ("Евразия. Кубок СНГ 2026", "2026-11-15"),
     113: ("Евразия. Кубок Президента РКФ 2026", "2026-11-14"),
     108: ("Россия. Кубок Москвы 2026", "2026-06-21"),
@@ -18,9 +21,14 @@ SHIBA_SHOWS = {
 }
 
 
-def _get(url):
+def _get(url, data=None):
     time.sleep(0.5)
-    request = Request(url, headers={"User-Agent": "RINGO calendar sync/1.0"})
+    headers = {"User-Agent": "RINGO calendar sync/1.0"}
+    if url.startswith(SHOWS):
+        headers["Cookie"] = "Language=ru-RU"
+    if data is not None:
+        headers["X-Requested-With"] = "XMLHttpRequest"
+    request = Request(url, data=data, headers=headers)
     with urlopen(request, timeout=12) as response:
         body = response.read(4_000_001)
     if len(body) > 4_000_000:
@@ -33,11 +41,17 @@ def _text(raw):
     return " ".join(value.split())
 
 
-def _public(raw):
+def _public(raw, dog_name=False):
     value = _text(raw)
+    if dog_name and "@" in value:
+        if re.search(r"@[^ ]+\.[^ ]+", value):
+            return ""
+        value_for_check = value.replace("@", "")
+    else:
+        value_for_check = value
     if len(value) > 360 or re.search(
         r"[@<>]|(?:\d[\s()+.\-]*){7}|телефон|тел\.|почт[аы]|контакт|https?://|www\.",
-        value, re.I,
+        value_for_check, re.I,
     ):
         return ""
     return value
@@ -120,15 +134,40 @@ def _calendar(output, now, checked):
             return
 
 
-def _protocol(body):
-    # Only the dog rows contain col-10. The separate title list includes people.
+def _breed(name):
+    # Some show listings append the judge after the breed.
+    name = re.sub(r" [A-Za-z]+(?: [A-Za-z]+)+$", "", name.strip())
+    return re.sub(r" xl$", " XL", name, flags=re.I)
+
+
+def _index(show):
+    url = SHOWS + f"ExhibitionResultListViewRefresh?exhibitionId={show}"
+    data = b"page=1&size=0&orderBy=&filter=&groupBy="
+    page = json.loads(_get(url, data))
+    if not page["data"] or len(page["data"]) != page["total"]:
+        raise ValueError("Incomplete breed index")
+    breeds = {}
+    for group in page["data"]:
+        for item in group["Items"]:
+            ident = str(item["DogBreedId"])
+            name = _breed(_public(item["Name"].partition(" (Specialty)")[0]).capitalize())
+            count = item["Count"]
+            if not ident.isdigit() or ident in breeds or not name or type(count) is not int or count < 0:
+                raise ValueError("Invalid breed index")
+            if count:
+                breeds[ident] = (name, count)
+    return breeds
+
+
+def _protocol(body, breed="Сиба"):
     results = {}
-    for block in re.findall(r'<div class="col-10">(.*?)<div class="clearboth"', body, re.S):
+    blocks = re.findall(r'<div class="col-10">(.*?)<div class="clearboth"', body, re.S)
+    for block in blocks:
         cells = re.findall(r'<div class="col-(\d+)\s*">([^<]*)</div>', block)
         if not cells or cells[0][0] != "5":
             raise ValueError("Missing dog")
-        match = re.fullmatch(r"\((\d+)\) (.+)", _text(cells[0][1]))
-        fields = [_text(value) for col, value in cells if col == "3"]
+        match = re.fullmatch(r"\((\d+)\) (.+)", _public(cells[0][1], dog_name=True))
+        fields = [_public(value) for col, value in cells if col == "3"]
         if not match or len(fields) != 2 or match[1] in results:
             raise ValueError("Incomplete protocol")
         grade = fields[0].split(" (")[0]
@@ -136,9 +175,126 @@ def _protocol(body):
         if place in ("1", "2", "3", "4"):
             grade += " " + ("I", "II", "III", "IV")[int(place) - 1]
         titles = [title.strip() for title in fields[1].split(",") if title.strip()]
-        results[match[1]] = dict(name=match[2], number=match[1], breed="Сиба",
+        results[match[1]] = dict(name=match[2], number=match[1], breed=breed,
                                  grade=grade, titles=titles)
+    # The summary can contain extra awards. Match only by catalogue number.
+    for title, number in re.findall(
+        r'<div class="col-2">([^<]+)</div>\s*<div class="col-5">\((\d+)\)', body
+    ):
+        award = _public(title)
+        if number in results and award and award not in results[number]["titles"]:
+            results[number]["titles"].append(award)
     return results
+
+
+def _source(show, ident):
+    return SHOWS + f"BreedView?exhibitionId={show}&dogBreedId={ident}"
+
+
+def _fetch(task):
+    show, ident, breed, count = task
+    source = _source(show, ident)
+    try:
+        results = _protocol(_get(source), breed)
+        if len(results) != count:
+            raise ValueError(f"Expected {count}, received {len(results)}")
+        return [dict(row, source=source) for row in results.values()]
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        print(f"RKF {show}/{ident}: {exc}", flush=True)
+        return []
+
+
+def _merge(output, task, rows, checked):
+    show, ident, breed, count = task
+    breed = _breed(breed)
+    rows = [dict(row, breed=breed) for row in rows]
+    key = f"rkfshow-{show}"
+    old = output.get(key, {})
+    source = _source(show, ident)
+    previous = old.get("results", [])
+    numbers = {row["number"] for row in rows}
+    kept = []
+    for row in previous:
+        if row.get("source") == source or (ident == "231" and row.get("breed") == "Сиба"):
+            if str(row["number"]) not in numbers:
+                return False
+        elif str(row["number"]) in numbers:
+            return False
+        else:
+            kept.append(row)
+    results = sorted(kept + rows, key=lambda row: int(row["number"]))
+    protocols = dict(old.get("protocols", {}))
+    protocols[ident] = dict(breed=breed, source=source, checked=checked, count=count)
+    name, day = PROTOCOL_SHOWS[show]
+    participants = [{k: row[k] for k in ("name", "number", "breed", "source") if k in row}
+                    for row in results]
+    output[key] = dict(old, name=name, date=day, city="Москва",
+                       source=SHOWS + f"ExhibitionResultListView?exhibitionId={show}",
+                       checked=checked, participants=participants, results=results, protocols=protocols)
+    return True
+
+
+def _tasks(output, full, completed):
+    tasks = []
+    for show in PROTOCOL_SHOWS:
+        try:
+            breeds = _index(show)
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+            print(f"RKF {show}: {exc}", flush=True)
+            continue
+        event = output.get(f"rkfshow-{show}", {})
+        protocols = event.get("protocols", {})
+        for ident, (breed, count) in breeds.items():
+            task = (show, ident, breed, count)
+            if task in completed:
+                continue
+            saved = protocols.get(ident, {})
+            timestamp = saved.get("checked", "") if saved.get("count") == count else ""
+            timestamp = max(timestamp, event.get("retries", {}).get(ident, ""))
+            tasks.append((timestamp, task))
+    tasks.sort(key=lambda pair: (pair[0], pair[1][1] != "231"))
+    return [task for _, task in (tasks if full else tasks[:8])]
+
+
+def _save(path, value):
+    temp = path.with_name(path.name + ".tmp")
+    temp.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")))
+    temp.replace(path)
+
+
+def _sync(output, checked, checkpoint=None):
+    completed = set()
+    if checkpoint and checkpoint.exists():
+        with checkpoint.open("r+b") as stream:
+            while line := stream.readline():
+                if not line.endswith(b"\n"):
+                    stream.truncate(stream.tell() - len(line))
+                    break
+                task, rows = json.loads(line)
+                if _merge(output, task, rows, checked):
+                    task[2] = _breed(task[2])
+                    completed.add(tuple(task))
+    tasks = _tasks(output, checkpoint is not None, completed)
+    print(f"RKF: {len(tasks)} protocols pending", flush=True)
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        for start in range(0, len(tasks), 12):
+            batch = tasks[start:start + 12]
+            for task, rows in zip(batch, pool.map(_fetch, batch)):
+                if rows and _merge(output, task, rows, checked):
+                    completed.add(task)
+                    if checkpoint:
+                        with checkpoint.open("a") as stream:
+                            stream.write(json.dumps([task, rows], ensure_ascii=False) + "\n")
+                else:
+                    if rows:
+                        print(f"RKF {task[0]}/{task[1]}: previous entries preserved", flush=True)
+                    key = f"rkfshow-{task[0]}"
+                    if key in output:
+                        retries = dict(output[key].get("retries", {}))
+                        retries[task[1]] = checked
+                        output[key] = dict(output[key], retries=retries)
+            if checkpoint:
+                print(f"RKF: {len(completed)} protocols saved", flush=True)
 
 
 def collect(previous: dict) -> dict:
@@ -149,18 +305,18 @@ def collect(previous: dict) -> dict:
         _calendar(output, now, checked)
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         pass
-    for show, (name, day) in SHIBA_SHOWS.items():
-        key = f"rkfshow-{show}"
-        old = previous.get(key, {})
-        source = SHOWS + f"BreedView?exhibitionId={show}&dogBreedId=231"
-        try:
-            results = _protocol(_get(source))
-            if not results or any(str(row["number"]) not in results for row in old.get("results", [])):
-                continue
-            participants = [{k: row[k] for k in ("name", "number", "breed")}
-                            for row in results.values()]
-            output[key] = dict(old, name=name, date=day, city="Москва", source=source,
-                               checked=checked, participants=participants, results=list(results.values()))
-        except (OSError, ValueError, KeyError, TypeError, AttributeError):
-            continue
+    _sync(output, checked)
     return output
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Import published RKF breed protocols")
+    parser.add_argument("snapshot", type=Path)
+    parser.add_argument("--checkpoint", type=Path, required=True)
+    args = parser.parse_args()
+    if args.snapshot.resolve() == args.checkpoint.resolve():
+        parser.error("Use separate snapshot and checkpoint paths")
+    report = json.loads(args.snapshot.read_text())
+    checked = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    _sync(report.setdefault("rkf", {}), checked, args.checkpoint)
+    _save(args.snapshot, report)
