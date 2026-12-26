@@ -1,0 +1,10 @@
+{
+  "name": "ringo-live-schedule",
+  "main": "worker.ts",
+  "compatibility_date": "2025-04-01",
+  "workers_dev": true,
+  "durable_objects": {
+    "bindings": [{ "name": "RINGS", "class_name": "RingSchedule" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["RingSchedule"] }]
+}
