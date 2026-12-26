@@ -1,29 +1,29 @@
 import { parseChoices, parseShiba } from "./shibaParser"
 import { registryKey } from "./registryKey.mjs"
 import { origin, pedigreeUrl, picturePath, sourceId } from "./sourcePhotos"
+import { otherPortrait } from "./extra"
 import ratings from "../../dog-index/rkf-20261225.json"
 
 const names = new Map<string, string>()
 for (const [breed, dogs] of ratings.groups as [string, [string, number][]][]) {
-  if (breed !== "СИБА") continue
   for (const [full, flags] of dogs) {
-    const key = registryKey(full)
+    const key = registryKey(breed) + "|" + registryKey(full)
     names.set(key, flags & 8 || names.has(key) ? "" : full)
   }
 }
 
 async function page(url: string) {
-  const options = { redirect: "manual" as const, signal: AbortSignal.timeout(10000), headers: { Accept: "text/html" } }
+  const options = { redirect: "manual" as const, signal: AbortSignal.timeout(10000), headers: { Accept: "text/html, application/json" } }
   let response = await fetch(url, options)
   if (response.status >= 300 && response.status < 400) {
     const target = new URL(response.headers.get("location") || "", url)
-    if (target.protocol !== "https:" || !["shiba-pedigree.ru", "www.shiba-pedigree.ru"].includes(target.host)
+    if (target.protocol !== "https:" || ![new URL(url).host, "shiba-pedigree.ru", "www.shiba-pedigree.ru"].includes(target.host)
       || target.pathname !== new URL(url).pathname || target.search !== new URL(url).search) {
       throw Error("Source redirect")
     }
     response = await fetch(target.href, options)
   }
-  if (!response.ok || !response.body || !response.headers.get("content-type")?.includes("text/html")) {
+  if (!response.ok || !response.body || !/text\/html|application\/json/.test(response.headers.get("content-type") || "")) {
     throw Error("Source unavailable " + response.status)
   }
   const reader = response.body.getReader()
@@ -64,16 +64,19 @@ export default {
     if (caller && !["https://ikquwii.github.io", "http://127.0.0.1:4419"].includes(caller)) {
       return new Response(null, { status: 403 })
     }
-    if (url.pathname !== "/shiba" || request.method !== "GET") return new Response(null, { status: 404 })
+    const shiba = url.pathname === "/shiba"
+    if ((!shiba && url.pathname !== "/portrait") || request.method !== "GET") return new Response(null, { status: 404 })
     const key = url.searchParams.get("name") ?? ""
-    const full = key.length <= 160 && names.get(key)
+    const breed = shiba ? "СИБА" : url.searchParams.get("breed") ?? ""
+    const full = key.length <= 160 && breed.length <= 140 && names.get(breed + "|" + key)
     const headers = { "Access-Control-Allow-Origin": caller ?? "https://ikquwii.github.io", Vary: "Origin" }
     if (!full) return Response.json(null, { headers })
-    const cacheKey = new Request(url.origin + "/shiba?name=" + encodeURIComponent(key))
+    const cacheKey = new Request(url.origin + url.pathname + "?name=" + encodeURIComponent(key) + "&breed=" + encodeURIComponent(breed) + "&v=3")
     const cached = await caches.default.match(cacheKey)
     if (cached) return Response.json(await cached.json(), { headers })
     try {
-      const photo = await lookup(full)
+      const resultPhoto = shiba ? await lookup(full) : await otherPortrait(full, breed, page)
+      const photo = resultPhoto && { full, ...resultPhoto }
       const result = Response.json(photo, { headers: { "Cache-Control": photo ? "public, max-age=86400" : "public, max-age=3600" } })
       ctx.waitUntil(caches.default.put(cacheKey, result.clone()))
       return Response.json(photo, { headers })
