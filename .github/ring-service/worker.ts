@@ -1,12 +1,14 @@
 import { DurableObject } from "cloudflare:workers"
+import { changePush, notify, parseChange, type Change, type PushEnv } from "./push"
 
-interface Env {
+interface Env extends PushEnv {
   RINGS: DurableObjectNamespace<RingSchedule>
 }
 
 const origins = new Set(["https://ikquwii.github.io", "http://127.0.0.1:4419"])
 const uuid = "[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}"
-const route = new RegExp(`^/v1/(${uuid})$`, "i")
+const route = new RegExp(`^/v1/(${uuid})(/push)?$`, "i")
+const deviceId = new RegExp(`^${uuid}$`, "i")
 const bearer = new RegExp(`^Bearer (${uuid})$`, "i")
 const maxBytes = 8192
 
@@ -48,7 +50,7 @@ async function readBody(request: Request): Promise<unknown> {
     bytes.set(value, length)
     length += value.length
   }
-  return JSON.parse(new TextDecoder("utf-8", { fatal: true }).decode(bytes.subarray(0, length)))
+  return JSON.parse(new TextDecoder("utf-8", { fatal: true, ignoreBOM: false }).decode(bytes.subarray(0, length)))
 }
 
 export class RingSchedule extends DurableObject<Env> {
@@ -56,6 +58,16 @@ export class RingSchedule extends DurableObject<Env> {
     super(ctx, env)
     ctx.storage.sql.exec("CREATE TABLE IF NOT EXISTS owner (secret TEXT NOT NULL)")
     ctx.storage.sql.exec("CREATE TABLE IF NOT EXISTS schedule (revision INTEGER NOT NULL, entry TEXT NOT NULL)")
+    ctx.storage.sql.exec(`CREATE TABLE IF NOT EXISTS push (
+      device TEXT PRIMARY KEY, endpoint TEXT UNIQUE NOT NULL, data TEXT NOT NULL, expires INTEGER, pending INTEGER
+    )`)
+  }
+
+  push(change: Change): Response {
+    if (change.action === "enable" && (!this.env.VAPID_PUBLIC || !this.env.VAPID_PRIVATE)) {
+      return new Response(null, { status: 503 })
+    }
+    return changePush(this.ctx.storage, change)
   }
 
   read(): Response {
@@ -66,9 +78,10 @@ export class RingSchedule extends DurableObject<Env> {
     return Response.json({ revision: row.revision, entry: JSON.parse(row.entry) })
   }
 
-  write(secret: string, revision: number, entry: string): Response {
+  write(secret: string, revision: number, entry: string, id: string): Response {
     const { sql } = this.ctx.storage
-    return this.ctx.storage.transactionSync(() => {
+    let changed = false
+    const response = this.ctx.storage.transactionSync(() => {
       const [owner] = sql.exec("SELECT secret FROM owner").toArray()
       if (owner && owner.secret !== secret) return new Response(null, { status: 403 })
       const [current] = sql.exec<{ revision: number; entry: string }>(
@@ -82,26 +95,47 @@ export class RingSchedule extends DurableObject<Env> {
         sql.exec("INSERT INTO schedule VALUES (?, ?)", revision, entry)
       } else if (current.revision !== revision) {
         sql.exec("UPDATE schedule SET revision = ?, entry = ?", revision, entry)
+        if (entry === "null") {
+          sql.exec("DELETE FROM push")
+        } else if (current.entry !== "null") {
+          const previous = JSON.parse(current.entry)
+          const next = JSON.parse(entry)
+          changed = previous.time !== next.time || previous.ring !== next.ring
+        }
       }
       return Response.json({ revision })
     })
+    if (changed) {
+      this.ctx.waitUntil(notify(sql, this.env, id, revision, JSON.parse(entry)).catch(() => {
+        console.warn("Push delivery failed")
+      }))
+    }
+    return response
   }
 }
 
 async function handle(request: Request, env: Env): Promise<Response> {
-  const match = route.exec(new URL(request.url).pathname)
-  if (!match) return new Response(null, { status: 404 })
+  const path = new URL(request.url).pathname
+  const match = route.exec(path)
+  if (!match && path !== "/v1/push-key") return new Response(null, { status: 404 })
   if (request.method === "OPTIONS") {
     return new Response(null, { status: 204, headers: {
-      "Access-Control-Allow-Methods": "GET, PUT, OPTIONS",
+      "Access-Control-Allow-Methods": "GET, PUT, POST, OPTIONS",
       "Access-Control-Allow-Headers": "Authorization, Content-Type",
     } })
   }
-  const schedule = env.RINGS.getByName(match[1].toLowerCase())
-  if (request.method === "GET") return schedule.read()
-  if (request.method !== "PUT") return new Response(null, { status: 405 })
+  if (!match) {
+    if (request.method !== "GET") return new Response(null, { status: 405 })
+    if (!env.VAPID_PUBLIC || !env.VAPID_PRIVATE) return new Response(null, { status: 503 })
+    return Response.json({ publicKey: env.VAPID_PUBLIC })
+  }
+  const id = match[1].toLowerCase()
+  const schedule = env.RINGS.getByName(id)
+  const push = !!match[2]
+  if (!push && request.method === "GET") return schedule.read()
+  if (request.method !== (push ? "POST" : "PUT")) return new Response(null, { status: 405 })
   const secret = bearer.exec(request.headers.get("Authorization") ?? "")?.[1]?.toLowerCase()
-  if (!secret || secret === match[1].toLowerCase()) return new Response(null, { status: 403 })
+  if (!push && (!secret || secret === id)) return new Response(null, { status: 403 })
   if (request.headers.get("Content-Type")?.split(";")[0].trim().toLowerCase() !== "application/json") {
     return new Response(null, { status: 415 })
   }
@@ -112,10 +146,15 @@ async function handle(request: Request, env: Env): Promise<Response> {
     return new Response(null, { status: 400 })
   }
   if (body instanceof Response) return body
+  if (push) {
+    const change = await parseChange(body, deviceId).catch(() => undefined)
+    if (!change) return new Response(null, { status: 400 })
+    return await schedule.push(change)
+  }
   if (hasFields(body, ["revision", "entry"]) && typeof body.revision === "number"
     && Number.isSafeInteger(body.revision) && body.revision > 0) {
     const entry = encodeEntry(body.entry)
-    if (entry !== undefined) return schedule.write(secret, body.revision, entry)
+    if (entry !== undefined && secret) return schedule.write(secret, body.revision, entry, id)
   }
   return new Response(null, { status: 400 })
 }
