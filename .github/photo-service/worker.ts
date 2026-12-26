@@ -3,6 +3,13 @@ import { registryKey } from "./registryKey.mjs"
 import { origin, pedigreeUrl, picturePath, sourceId } from "./sourcePhotos"
 import { otherPortrait } from "./extra"
 import ratings from "../../dog-index/rkf-20261225.json"
+import catalog from "../../dog-index/cat86.json"
+import { breedKey } from "./dogIdentity"
+import { snapshot, aiko } from "./verifiedShiba"
+import cards from "./findDogCards.json"
+import duplicates from "./duplicates.json"
+import { community } from "./community"
+export { CommunityPhoto } from "./community"
 
 const names = new Map<string, string>()
 for (const [breed, dogs] of ratings.groups as [string, [string, number][]][]) {
@@ -42,14 +49,21 @@ async function page(url: string) {
   }
 }
 
-async function lookup(full: string) {
+const conflicts = new Set(catalog.map(([full, breed]) => breedKey(String(breed)) + "|" + registryKey(String(full))))
+const knownPhotos = new Set([snapshot, aiko, ...cards]
+  .filter(card => card.photos.length)
+  .map(card => breedKey(card.breed) + "|" + registryKey(card.full)))
+
+async function lookup(full: string, strict = false) {
   const search = new URL("/results.php", origin)
   search.searchParams.set("mode", "simple")
   search.searchParams.set("keyword", full)
   const ids = parseChoices(await page(search.href), full)
+  if (strict && ids.length > 1) return { conflict: true }
   if (ids.length !== 1 || !sourceId.test(ids[0])) return null
   const html = await page(pedigreeUrl(ids[0]))
   const record = parseShiba(html, ids[0])
+  if (strict && (!record || registryKey(record.full) !== registryKey(full))) throw Error("Source unavailable")
   if (!record || registryKey(record.full) !== registryKey(full)) return null
   const path = record.photos.find((photo, i) =>
     picturePath.test(photo) && html.includes('MyCopyright[' + i + '] = "";')
@@ -58,11 +72,25 @@ async function lookup(full: string) {
 }
 
 export default {
-  async fetch(request: Request, _env: unknown, ctx: ExecutionContext) {
+  async fetch(request: Request, env: { COMMUNITY: DurableObjectNamespace }, ctx: ExecutionContext) {
     const url = new URL(request.url)
     const caller = request.headers.get("Origin")
     if (caller && !["https://ikquwii.github.io", "http://127.0.0.1:4419"].includes(caller)) {
       return new Response(null, { status: 403 })
+    }
+    if (url.pathname === "/community") {
+      return community(request, env.COMMUNITY, async (breed, name, checkPhoto) => {
+        const key = breed + "|" + name
+        const full = names.get(key)
+        if (full === undefined) return 404
+        if (!full || conflicts.has(breedKey(breed) + "|" + name) || duplicates.includes(name)) return 409
+        if (checkPhoto) {
+          if (knownPhotos.has(key)) return 409
+          const existing = breed === "СИБА" ? await lookup(full, true) : await otherPortrait(full, breed, page)
+          if (existing) return 409
+        }
+        return 200
+      })
     }
     const shiba = url.pathname === "/shiba"
     if ((!shiba && url.pathname !== "/portrait") || request.method !== "GET") return new Response(null, { status: 404 })

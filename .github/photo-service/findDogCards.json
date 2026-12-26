@@ -1,0 +1,3866 @@
+[
+  {
+    "id": "80475",
+    "full": "BRIGHT RAY YURI NAKAMURA",
+    "breed": "Сиба",
+    "birth": "2022-10-16",
+    "sex": "Сука",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "BRIGHT RAY",
+    "father": "TERRA DI AMORE UINSTON FOR REDSTORY",
+    "mother": "BEAUTIFUL GOLD RING WITH BRIGHT RAY",
+    "titles": [
+      "Junior Champion Russia",
+      "CHAMPION RUSSIA",
+      "Champion RKF"
+    ],
+    "candidates": [],
+    "tests": [
+      "T1",
+      "GM1-N",
+      "GM2-N",
+      "HD-A"
+    ],
+    "photos": [
+      "pics/medium/2420/med_641a19944c6e1.jpeg",
+      "pics/medium/2420/med_641cbfc638ffa.jpeg",
+      "pics/medium/2420/med_67c12ec9d8608.jpeg"
+    ],
+    "siblings": [
+      {
+        "id": "80454",
+        "full": "BRIGHT RAY YUMIKO SMILE"
+      }
+    ],
+    "children": [],
+    "ancestors": [
+      {
+        "id": "74337",
+        "full": "TERRA DI AMORE UINSTON FOR REDSTORY",
+        "slot": 2
+      },
+      {
+        "id": "75749",
+        "full": "BEAUTIFUL GOLD RING WITH BRIGHT RAY",
+        "slot": 3
+      },
+      {
+        "id": "73784",
+        "full": "TRIUMF SIBIRI AKIRO KATSURO",
+        "slot": 4
+      },
+      {
+        "id": "73785",
+        "full": "TERRA DI AMORE YAMAKASI",
+        "slot": 5
+      },
+      {
+        "id": "68395",
+        "full": "FAITER BRED PITT",
+        "slot": 6
+      },
+      {
+        "id": "75750",
+        "full": "HAKONE IDZU FUGA",
+        "slot": 7
+      },
+      {
+        "id": "65086",
+        "full": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+        "slot": 8
+      },
+      {
+        "id": "69077",
+        "full": "DAR CHINGIZA VEST VIRGINIA",
+        "slot": 9
+      },
+      {
+        "id": "70124",
+        "full": "HIKAY'S TAKES THE LEAD",
+        "slot": 10
+      },
+      {
+        "id": "72992",
+        "full": "SAMURAI AIKO",
+        "slot": 11
+      },
+      {
+        "id": "67752",
+        "full": "HANDZIMEMESITE FUUSAI-NO II",
+        "slot": 12
+      },
+      {
+        "id": "65100",
+        "full": "HANDZIMEMESITE ZITSU O TATERU",
+        "slot": 13
+      },
+      {
+        "id": "65529",
+        "full": "HANDZIMEMESITE HARI",
+        "slot": 14
+      },
+      {
+        "id": "69353",
+        "full": "HAKONE IDZU ZARA NESIN",
+        "slot": 15
+      },
+      {
+        "id": "63550",
+        "full": "KYUURYUOU GO NOTO HEISEIAN",
+        "slot": 16
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 17
+      },
+      {
+        "id": "66453",
+        "full": "HANDZIMEMESITE YUGAKE",
+        "slot": 18
+      },
+      {
+        "id": "68772",
+        "full": "MURAKAMI MIKI KIYOSI",
+        "slot": 19
+      },
+      {
+        "id": "69029",
+        "full": "COPPERDOTS ONE TO WATCH AT HIKAY'S",
+        "slot": 20
+      },
+      {
+        "id": "69124",
+        "full": "HIKAY'S DAMIT JANET",
+        "slot": 21
+      },
+      {
+        "id": "68214",
+        "full": "SAMURAIGIARDINIDIMEIJI",
+        "slot": 22
+      },
+      {
+        "id": "72414",
+        "full": "LADY BLACK",
+        "slot": 23
+      },
+      {
+        "id": "63699",
+        "full": "HANDZIMEMESITE HIROSHI",
+        "slot": 24
+      },
+      {
+        "id": "63711",
+        "full": "MARA-SHIMAS MICHI NARANUKOI",
+        "slot": 25
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 26
+      },
+      {
+        "id": "63350",
+        "full": "HANDZIMEMESITE YAKUHIME",
+        "slot": 27
+      },
+      {
+        "id": "65398",
+        "full": "NIDAI TERUKUNI GO KUWANA MITOMOSOU",
+        "slot": 28
+      },
+      {
+        "id": "65279",
+        "full": "HANDZIMEMESITE BRILLIANT",
+        "slot": 29
+      },
+      {
+        "id": "67008",
+        "full": "HANDZIMEMESITE FUSIGI",
+        "slot": 30
+      },
+      {
+        "id": "66972",
+        "full": "HAKONE IDZU REY HANA",
+        "slot": 31
+      }
+    ],
+    "updated": "2025-02-28"
+  },
+  {
+    "id": "74337",
+    "full": "TERRA DI AMORE UINSTON FOR REDSTORY",
+    "breed": "Сиба",
+    "birth": "2019-08-11",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "TERRA DI AMORE",
+    "father": "TRIUMF SIBIRI AKIRO KATSURO",
+    "mother": "TERRA DI AMORE YAMAKASI",
+    "titles": [
+      "JCH RUSSIA, JCH RKF, CH RUSSIA, CH RKF"
+    ],
+    "candidates": [],
+    "tests": [
+      "GM1 - N/N, GM2 - N/N, ay/ay, E/E, PATELLA 0/0, HD-A, ED-0, S/S"
+    ],
+    "photos": [],
+    "siblings": [
+      {
+        "id": "75096",
+        "full": "TERRA DI AMORE UILFRED"
+      }
+    ],
+    "children": [
+      {
+        "id": "80454",
+        "full": "BRIGHT RAY YUMIKO SMILE"
+      },
+      {
+        "id": "80475",
+        "full": "BRIGHT RAY YURI NAKAMURA"
+      },
+      {
+        "id": "79287",
+        "full": "DZEMBI CZUEY EIRY"
+      },
+      {
+        "id": "79288",
+        "full": "DZEMBI CZUTENKE ANDO"
+      },
+      {
+        "id": "79929",
+        "full": "DZEMBI GANYU"
+      },
+      {
+        "id": "79927",
+        "full": "DZEMBI GAROU"
+      },
+      {
+        "id": "79928",
+        "full": "DZEMBI GORO"
+      },
+      {
+        "id": "78416",
+        "full": "DZEMBI INARI"
+      },
+      {
+        "id": "83189",
+        "full": "DZEMBI ITORI YUMA"
+      },
+      {
+        "id": "79289",
+        "full": "DZEMBI TSITHERA"
+      },
+      {
+        "id": "84263",
+        "full": "DZEMBI UESUGI KENSHIN"
+      },
+      {
+        "id": "84251",
+        "full": "DZEMBI UME KADZE FUKU"
+      },
+      {
+        "id": "84252",
+        "full": "DZEMBI UMIKO YUKI"
+      },
+      {
+        "id": "84256",
+        "full": "DZEMBI URASIMA TARO"
+      },
+      {
+        "id": "76483",
+        "full": "DZEMBI VADZUMA HIROSHI"
+      },
+      {
+        "id": "76549",
+        "full": "DZEMBI VAKARI AIKEN"
+      },
+      {
+        "id": "79388",
+        "full": "DZEMBI YUDZIRO"
+      },
+      {
+        "id": "79387",
+        "full": "DZEMBI YUKI HIRO"
+      },
+      {
+        "id": "79389",
+        "full": "DZEMBI YUSY"
+      },
+      {
+        "id": "77302",
+        "full": "GAIKOUSEN SANKAN HONSHUU"
+      },
+      {
+        "id": "77303",
+        "full": "GENSEI SHAMISEN MIZUGIWANI ISHIKARIGAWA"
+      },
+      {
+        "id": "77256",
+        "full": "GENSHU OITE YAMAGUNI"
+      },
+      {
+        "id": "77258",
+        "full": "GETSUYA SAKURA KAORI KAJUENNAKA"
+      },
+      {
+        "id": "79062",
+        "full": "ORE-SAMA AIBO"
+      },
+      {
+        "id": "79063",
+        "full": "ORE-SAMA AKIHIRO HIROSHI"
+      },
+      {
+        "id": "79064",
+        "full": "ORE-SAMA AMI LISSI"
+      },
+      {
+        "id": "79122",
+        "full": "ORE-SAMA AYANOKOJI"
+      },
+      {
+        "id": "79065",
+        "full": "ORE-SAMA AYUMI MIYOKO"
+      },
+      {
+        "id": "82132",
+        "full": "ORE-SAMA BARSELONA"
+      },
+      {
+        "id": "82133",
+        "full": "ORE-SAMA BAVARIA YURI"
+      },
+      {
+        "id": "82134",
+        "full": "ORE-SAMA BENFIKA"
+      },
+      {
+        "id": "82135",
+        "full": "ORE-SAMA BORUSSIA"
+      },
+      {
+        "id": "80046",
+        "full": "ORE-SAMA WAKANAMI YASU"
+      },
+      {
+        "id": "80047",
+        "full": "ORE-SAMA WAKI TARU"
+      },
+      {
+        "id": "79988",
+        "full": "ORE-SAMA WATARU KOFUKU"
+      },
+      {
+        "id": "80045",
+        "full": "ORE-SAMA WATASHI MIYOKO"
+      },
+      {
+        "id": "83812",
+        "full": "REDSTORY BAILEYS"
+      },
+      {
+        "id": "83810",
+        "full": "REDSTORY BANSHO JACKSON"
+      },
+      {
+        "id": "83811",
+        "full": "REDSTORY BIKKURI NORI"
+      },
+      {
+        "id": "83807",
+        "full": "REDSTORY BOND"
+      },
+      {
+        "id": "83819",
+        "full": "REDSTORY GABI LADY LUCK"
+      },
+      {
+        "id": "83818",
+        "full": "REDSTORY GAIANA"
+      },
+      {
+        "id": "83817",
+        "full": "REDSTORY GILMORE GOLDEN BOY"
+      },
+      {
+        "id": "83816",
+        "full": "REDSTORY GLORIOUS WILLIAM"
+      },
+      {
+        "id": "76888",
+        "full": "REDSTORY ICHI BAISEY"
+      },
+      {
+        "id": "76887",
+        "full": "REDSTORY ISAMI NEO ZARAVAZU"
+      },
+      {
+        "id": "76886",
+        "full": "REDSTORY JACQUELINE"
+      },
+      {
+        "id": "76885",
+        "full": "REDSTORY JACY JAZZ"
+      },
+      {
+        "id": "76884",
+        "full": "REDSTORY JIMMY BOSS"
+      },
+      {
+        "id": "76889",
+        "full": "REDSTORY JOSHIKO"
+      },
+      {
+        "id": "78464",
+        "full": "REDSTORY KISENASATO"
+      },
+      {
+        "id": "78983",
+        "full": "REDSTORY MAY MAMORITAI"
+      },
+      {
+        "id": "78982",
+        "full": "REDSTORY MELODY"
+      },
+      {
+        "id": "78981",
+        "full": "REDSTORY MESAYOSHI"
+      },
+      {
+        "id": "79557",
+        "full": "REDSTORY NAMI"
+      },
+      {
+        "id": "79555",
+        "full": "REDSTORY NIKKI"
+      },
+      {
+        "id": "79556",
+        "full": "REDSTORY NORRIS"
+      },
+      {
+        "id": "80829",
+        "full": "REDSTORY RIRY"
+      },
+      {
+        "id": "80827",
+        "full": "REDSTORY ROKKY"
+      },
+      {
+        "id": "80828",
+        "full": "REDSTORY RUBY"
+      },
+      {
+        "id": "80826",
+        "full": "REDSTORY SABRINA"
+      },
+      {
+        "id": "80824",
+        "full": "REDSTORY SIMEN"
+      },
+      {
+        "id": "80825",
+        "full": "REDSTORY SKARLET"
+      },
+      {
+        "id": "80823",
+        "full": "REDSTORY SPIKE"
+      },
+      {
+        "id": "80818",
+        "full": "REDSTORY TAKARA"
+      },
+      {
+        "id": "80820",
+        "full": "REDSTORY TIKA FUDJIWARA"
+      },
+      {
+        "id": "80819",
+        "full": "REDSTORY TOMOMI ITANO"
+      },
+      {
+        "id": "82735",
+        "full": "REDSTORY TSUBAKI SAKURA"
+      },
+      {
+        "id": "82736",
+        "full": "REDSTORY TSUNADE MIYADZAWA"
+      },
+      {
+        "id": "82734",
+        "full": "REDSTORY TSUNAYOSHI SAWADA"
+      },
+      {
+        "id": "82733",
+        "full": "REDSTORY TSURUGI INAGAMI"
+      },
+      {
+        "id": "83814",
+        "full": "REDSTORY VALENCIA"
+      },
+      {
+        "id": "83813",
+        "full": "REDSTORY VINCENZO"
+      },
+      {
+        "id": "83815",
+        "full": "REDSTORY VIVIEN"
+      },
+      {
+        "id": "81616",
+        "full": "RENRI IZ IMPERII STRAZHEY"
+      },
+      {
+        "id": "84173",
+        "full": "TERUKO TAMASHI AIKA"
+      },
+      {
+        "id": "84172",
+        "full": "TERUKO TAMASHI AKIRA"
+      },
+      {
+        "id": "84174",
+        "full": "TERUKO TAMASHI ATARI"
+      },
+      {
+        "id": "76709",
+        "full": "VATASHI NO OMAMORI HAKUHO"
+      },
+      {
+        "id": "76711",
+        "full": "VATASHI NO OMAMORI HANAMI"
+      },
+      {
+        "id": "76710",
+        "full": "VATASHI NO OMAMORI HARUKA"
+      },
+      {
+        "id": "76708",
+        "full": "VATASHI NO OMAMORI HIROSHI"
+      },
+      {
+        "id": "79963",
+        "full": "VATASHI NO OMAMORI ICHIRO SEKAI"
+      },
+      {
+        "id": "79964",
+        "full": "VATASHI NO OMAMORI IMEI"
+      },
+      {
+        "id": "78702",
+        "full": "VATASHI NO OMAMORI WAKAGI"
+      },
+      {
+        "id": "78741",
+        "full": "VATASHI NO OMAMORI WAKANAMI"
+      },
+      {
+        "id": "78455",
+        "full": "VATASHI NO OMAMORI WAKESHI"
+      },
+      {
+        "id": "77569",
+        "full": "VATASHI NO OMAMORI WAKUSEY"
+      },
+      {
+        "id": "65753",
+        "full": "VATASHI NO OMAMORI WATARU"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "73784",
+        "full": "TRIUMF SIBIRI AKIRO KATSURO",
+        "slot": 2
+      },
+      {
+        "id": "73785",
+        "full": "TERRA DI AMORE YAMAKASI",
+        "slot": 3
+      },
+      {
+        "id": "65086",
+        "full": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+        "slot": 4
+      },
+      {
+        "id": "69077",
+        "full": "DAR CHINGIZA VEST VIRGINIA",
+        "slot": 5
+      },
+      {
+        "id": "70124",
+        "full": "HIKAY'S TAKES THE LEAD",
+        "slot": 6
+      },
+      {
+        "id": "72992",
+        "full": "SAMURAI AIKO",
+        "slot": 7
+      },
+      {
+        "id": "63550",
+        "full": "KYUURYUOU GO NOTO HEISEIAN",
+        "slot": 8
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 9
+      },
+      {
+        "id": "66453",
+        "full": "HANDZIMEMESITE YUGAKE",
+        "slot": 10
+      },
+      {
+        "id": "68772",
+        "full": "MURAKAMI MIKI KIYOSI",
+        "slot": 11
+      },
+      {
+        "id": "69029",
+        "full": "COPPERDOTS ONE TO WATCH AT HIKAY'S",
+        "slot": 12
+      },
+      {
+        "id": "69124",
+        "full": "HIKAY'S DAMIT JANET",
+        "slot": 13
+      },
+      {
+        "id": "68214",
+        "full": "SAMURAIGIARDINIDIMEIJI",
+        "slot": 14
+      },
+      {
+        "id": "72414",
+        "full": "LADY BLACK",
+        "slot": 15
+      },
+      {
+        "id": "63551",
+        "full": "HIBIKI GO HAKUSAN YOSHINOSOU",
+        "slot": 16
+      },
+      {
+        "id": "63554",
+        "full": "SAKURYURIHIME GO DENEN KAWASAKISOU",
+        "slot": 17
+      },
+      {
+        "id": "63714",
+        "full": "HIROSE NO SHOUGUN GO ENSHUU HIROSESOU",
+        "slot": 18
+      },
+      {
+        "id": "63555",
+        "full": "SHIZUKU GO YAMATO SHINZANSOU",
+        "slot": 19
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 20
+      },
+      {
+        "id": "65107",
+        "full": "ORIENTA HOSHI NO AME",
+        "slot": 21
+      },
+      {
+        "id": "65299",
+        "full": "HANDZIMEMESITE BOUKEN",
+        "slot": 22
+      },
+      {
+        "id": "63730",
+        "full": "SNEZHNYI ANGEL AKANE",
+        "slot": 23
+      },
+      {
+        "id": "69030",
+        "full": "TOUSHIN NO TAIRA GO KISHUU TOUSHINSOU",
+        "slot": 24
+      },
+      {
+        "id": "69032",
+        "full": "COPPERDOTS BEIKOKU ICHIBAN",
+        "slot": 25
+      },
+      {
+        "id": "69125",
+        "full": "KINTOKI SHINDA KASHSHU",
+        "slot": 26
+      },
+      {
+        "id": "69126",
+        "full": "HIKAY'S QUE SERA SERA",
+        "slot": 27
+      },
+      {
+        "id": "66500",
+        "full": "AKIRYUU GO SHUN'YOU KENSHA",
+        "slot": 28
+      },
+      {
+        "id": "68215",
+        "full": "KAIHIME GO SHUN'YOU KENSHA",
+        "slot": 29
+      },
+      {
+        "id": "65843",
+        "full": "MAN IN BLACK DEL BIAGIO",
+        "slot": 30
+      },
+      {
+        "id": "65844",
+        "full": "BAKSIA DEL BIAGIO",
+        "slot": 31
+      }
+    ],
+    "updated": "2022-08-26"
+  },
+  {
+    "id": "75749",
+    "full": "BEAUTIFUL GOLD RING WITH BRIGHT RAY",
+    "breed": "Сиба",
+    "birth": "2019-07-25",
+    "sex": "Сука",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "",
+    "father": "FAITER BRED PITT",
+    "mother": "HAKONE IDZU FUGA",
+    "titles": [],
+    "candidates": [],
+    "tests": [],
+    "photos": [
+      "pics/medium/2420/med_601d874a2215f.jpeg"
+    ],
+    "siblings": [
+      {
+        "id": "81864",
+        "full": "BAYNIS AMANDA SPRING"
+      },
+      {
+        "id": "76655",
+        "full": "BIKO HATSUKON"
+      }
+    ],
+    "children": [
+      {
+        "id": "80454",
+        "full": "BRIGHT RAY YUMIKO SMILE"
+      },
+      {
+        "id": "80475",
+        "full": "BRIGHT RAY YURI NAKAMURA"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "68395",
+        "full": "FAITER BRED PITT",
+        "slot": 2
+      },
+      {
+        "id": "75750",
+        "full": "HAKONE IDZU FUGA",
+        "slot": 3
+      },
+      {
+        "id": "67752",
+        "full": "HANDZIMEMESITE FUUSAI-NO II",
+        "slot": 4
+      },
+      {
+        "id": "65100",
+        "full": "HANDZIMEMESITE ZITSU O TATERU",
+        "slot": 5
+      },
+      {
+        "id": "65529",
+        "full": "HANDZIMEMESITE HARI",
+        "slot": 6
+      },
+      {
+        "id": "69353",
+        "full": "HAKONE IDZU ZARA NESIN",
+        "slot": 7
+      },
+      {
+        "id": "63699",
+        "full": "HANDZIMEMESITE HIROSHI",
+        "slot": 8
+      },
+      {
+        "id": "63711",
+        "full": "MARA-SHIMAS MICHI NARANUKOI",
+        "slot": 9
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 10
+      },
+      {
+        "id": "63350",
+        "full": "HANDZIMEMESITE YAKUHIME",
+        "slot": 11
+      },
+      {
+        "id": "65398",
+        "full": "NIDAI TERUKUNI GO KUWANA MITOMOSOU",
+        "slot": 12
+      },
+      {
+        "id": "65279",
+        "full": "HANDZIMEMESITE BRILLIANT",
+        "slot": 13
+      },
+      {
+        "id": "67008",
+        "full": "HANDZIMEMESITE FUSIGI",
+        "slot": 14
+      },
+      {
+        "id": "66972",
+        "full": "HAKONE IDZU REY HANA",
+        "slot": 15
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 16
+      },
+      {
+        "id": "63700",
+        "full": "MARA-SHIMAS THE WARRIOR PRINCESS",
+        "slot": 17
+      },
+      {
+        "id": "63712",
+        "full": "MARA-SHIMAS ICHI KANA YUUSHI",
+        "slot": 18
+      },
+      {
+        "id": "65728",
+        "full": "MARA-SHIMAS STAND UP AND SHOUT",
+        "slot": 19
+      },
+      {
+        "id": "63201",
+        "full": "MORI NO TOYOKUNI GO YOSHINO ICHIMORISOU",
+        "slot": 20
+      },
+      {
+        "id": "63208",
+        "full": "WAKAME GO KUWANA MITOMOSOU",
+        "slot": 21
+      },
+      {
+        "id": "63274",
+        "full": "VORMUND TO RUSSIA WITH LOVE",
+        "slot": 22
+      },
+      {
+        "id": "63270",
+        "full": "AISITE IMASSKI DES",
+        "slot": 23
+      },
+      {
+        "id": "65530",
+        "full": "TERUKUNI GO KUWANA MITOMOSOU",
+        "slot": 24
+      },
+      {
+        "id": "65532",
+        "full": "JUNE GO KUWANA MITOMOSOU",
+        "slot": 25
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 26
+      },
+      {
+        "id": "63541",
+        "full": "MARA-SHIMAS MAMI REIGAI",
+        "slot": 27
+      },
+      {
+        "id": "65640",
+        "full": "HANDZIMEMESITE O-RAYDON",
+        "slot": 28
+      },
+      {
+        "id": "63350",
+        "full": "HANDZIMEMESITE YAKUHIME",
+        "slot": 29
+      },
+      {
+        "id": "65529",
+        "full": "HANDZIMEMESITE HARI",
+        "slot": 30
+      },
+      {
+        "id": "66426",
+        "full": "SNEZHNYI ANGEL ETSU",
+        "slot": 31
+      }
+    ],
+    "updated": "2020-07-31"
+  },
+  {
+    "id": "68445",
+    "full": "DEMISHSTAR HAKUHO",
+    "breed": "Сиба",
+    "birth": "2015-11-05",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "DEMISHSTAR",
+    "father": "RAION GO NARIMUNESOU MUTAI",
+    "mother": "BENIKOMACHI GO SEISHUUSOU MUTAI",
+    "titles": [
+      "JCH RUS, CH RUS, CH RKF"
+    ],
+    "candidates": [],
+    "tests": [
+      "EYES CLEAR, PATELLA 0/0, HD-A. ED-0, GM1 - N/N, GM2 - N/N, EE"
+    ],
+    "photos": [],
+    "siblings": [
+      {
+        "id": "69862",
+        "full": "DEMISHSTAR HAMARYUYU GO"
+      },
+      {
+        "id": "69863",
+        "full": "DEMISHSTAR HANABI DZHINKEY"
+      },
+      {
+        "id": "69548",
+        "full": "DEMISHSTAR HAYATE"
+      }
+    ],
+    "children": [
+      {
+        "id": "70562",
+        "full": "DEMISHSTAR HANAKO"
+      },
+      {
+        "id": "70563",
+        "full": "DEMISHSTAR HARU NO HANA"
+      },
+      {
+        "id": "70561",
+        "full": "DEMISHSTAR HIKARYU TAMASHI"
+      },
+      {
+        "id": "70564",
+        "full": "DEMISHSTAR HIROMI AZUMA"
+      },
+      {
+        "id": "70560",
+        "full": "DEMISHSTAR HIROSHI NO YUDZHIN"
+      },
+      {
+        "id": "73595",
+        "full": "DZEMBI BOKUTO"
+      },
+      {
+        "id": "71785",
+        "full": "DZEMBI DAICHI YOKO"
+      },
+      {
+        "id": "76962",
+        "full": "DZEMBI DAIQUIRI I"
+      },
+      {
+        "id": "76963",
+        "full": "DZEMBI DAJTAN TORY"
+      },
+      {
+        "id": "71804",
+        "full": "DZEMBI DANKIN"
+      },
+      {
+        "id": "73185",
+        "full": "DZEMBI DAYDZIN"
+      },
+      {
+        "id": "73186",
+        "full": "DZEMBI DAYON"
+      },
+      {
+        "id": "75196",
+        "full": "DZEMBI DJINA"
+      },
+      {
+        "id": "76961",
+        "full": "DZEMBI DJUN MOMO"
+      },
+      {
+        "id": "75197",
+        "full": "DZEMBI DJUNKO"
+      },
+      {
+        "id": "73184",
+        "full": "DZEMBI DZEAI"
+      },
+      {
+        "id": "78281",
+        "full": "DZEMBI EGOSHUA"
+      },
+      {
+        "id": "70575",
+        "full": "DZEMBI EIKO KIYOSHI PIE"
+      },
+      {
+        "id": "78280",
+        "full": "DZEMBI EKATO"
+      },
+      {
+        "id": "73240",
+        "full": "DZEMBI EKI"
+      },
+      {
+        "id": "73659",
+        "full": "DZEMBI ELBRUS"
+      },
+      {
+        "id": "74642",
+        "full": "DZEMBI ELF"
+      },
+      {
+        "id": "78279",
+        "full": "DZEMBI ELIKA"
+      },
+      {
+        "id": "73631",
+        "full": "DZEMBI ELVIS"
+      },
+      {
+        "id": "75599",
+        "full": "DZEMBI EMMAN"
+      },
+      {
+        "id": "75218",
+        "full": "DZEMBI EN"
+      },
+      {
+        "id": "73309",
+        "full": "DZEMBI ENDO"
+      },
+      {
+        "id": "73336",
+        "full": "DZEMBI ENHO"
+      },
+      {
+        "id": "75292",
+        "full": "DZEMBI ENSHI"
+      },
+      {
+        "id": "70576",
+        "full": "DZEMBI ERIE DJESSY"
+      },
+      {
+        "id": "71827",
+        "full": "DZEMBI ESEY ICHIRO"
+      },
+      {
+        "id": "75008",
+        "full": "DZEMBI ETOKU"
+      },
+      {
+        "id": "74525",
+        "full": "DZEMBI ETSUKO"
+      },
+      {
+        "id": "72932",
+        "full": "DZEMBI EYDJI"
+      },
+      {
+        "id": "70577",
+        "full": "DZEMBI EYRIE AKIRA"
+      },
+      {
+        "id": "76208",
+        "full": "DZEMBI FREYA"
+      },
+      {
+        "id": "74411",
+        "full": "DZEMBI FUDJI AIKA"
+      },
+      {
+        "id": "74410",
+        "full": "DZEMBI FUKUDEN AKIO"
+      },
+      {
+        "id": "74413",
+        "full": "DZEMBI FUKURI GAMI"
+      },
+      {
+        "id": "76263",
+        "full": "DZEMBI FUMIKO"
+      },
+      {
+        "id": "74412",
+        "full": "DZEMBI FUMIKO AKI"
+      },
+      {
+        "id": "73268",
+        "full": "DZEMBI GABRIELLA EMI"
+      },
+      {
+        "id": "71617",
+        "full": "DZEMBI GAMI KEYKO"
+      },
+      {
+        "id": "73267",
+        "full": "DZEMBI GAYDZIRO"
+      },
+      {
+        "id": "71615",
+        "full": "DZEMBI GENKI KAZOKU KOKORO"
+      },
+      {
+        "id": "71616",
+        "full": "DZEMBI GIN IDZUMI GYOZA"
+      },
+      {
+        "id": "73269",
+        "full": "DZEMBI GINGA"
+      },
+      {
+        "id": "72547",
+        "full": "DZEMBI HARUMI"
+      },
+      {
+        "id": "74169",
+        "full": "DZEMBI HEISEY"
+      },
+      {
+        "id": "78912",
+        "full": "DZEMBI HIME"
+      },
+      {
+        "id": "72546",
+        "full": "DZEMBI HITOSHI"
+      },
+      {
+        "id": "77309",
+        "full": "DZEMBI HOKIBOSI"
+      },
+      {
+        "id": "72545",
+        "full": "DZEMBI HOSHIKA"
+      },
+      {
+        "id": "75355",
+        "full": "DZEMBI HOSHIKO"
+      },
+      {
+        "id": "72720",
+        "full": "DZEMBI HOUMI"
+      },
+      {
+        "id": "70780",
+        "full": "DZEMBI ICHIRO"
+      },
+      {
+        "id": "83067",
+        "full": "DZEMBI IMIDZIKI"
+      },
+      {
+        "id": "78522",
+        "full": "DZEMBI INE NAGASUME"
+      },
+      {
+        "id": "70779",
+        "full": "DZEMBI INEKO INE"
+      },
+      {
+        "id": "78521",
+        "full": "DZEMBI IRAYSIN KAYKA"
+      },
+      {
+        "id": "70043",
+        "full": "DZEMBI ITIRO NADAKAY"
+      },
+      {
+        "id": "73178",
+        "full": "DZEMBI ITOSY YUKI"
+      },
+      {
+        "id": "78524",
+        "full": "DZEMBI IYA HANNI"
+      },
+      {
+        "id": "78523",
+        "full": "DZEMBI IZUMI DEYKIN"
+      },
+      {
+        "id": "71854",
+        "full": "DZEMBI KABI"
+      },
+      {
+        "id": "75474",
+        "full": "DZEMBI KAGEMI YUKI"
+      },
+      {
+        "id": "73780",
+        "full": "DZEMBI KAIBIDZIN"
+      },
+      {
+        "id": "71886",
+        "full": "DZEMBI KAIFU"
+      },
+      {
+        "id": "71513",
+        "full": "DZEMBI KAMMI"
+      },
+      {
+        "id": "73811",
+        "full": "DZEMBI KAORI"
+      },
+      {
+        "id": "71853",
+        "full": "DZEMBI KASUMI"
+      },
+      {
+        "id": "73808",
+        "full": "DZEMBI KETSU"
+      },
+      {
+        "id": "71880",
+        "full": "DZEMBI KEYKO KENOBI"
+      },
+      {
+        "id": "73189",
+        "full": "DZEMBI KICHIRO"
+      },
+      {
+        "id": "71870",
+        "full": "DZEMBI KIMIKO"
+      },
+      {
+        "id": "71922",
+        "full": "DZEMBI KIMMI"
+      },
+      {
+        "id": "73694",
+        "full": "DZEMBI KIYOSHI"
+      },
+      {
+        "id": "73807",
+        "full": "DZEMBI KODZHI"
+      },
+      {
+        "id": "75494",
+        "full": "DZEMBI KOKORO"
+      },
+      {
+        "id": "75493",
+        "full": "DZEMBI KUMA"
+      },
+      {
+        "id": "71852",
+        "full": "DZEMBI KUMAMON"
+      },
+      {
+        "id": "74114",
+        "full": "DZEMBI MAISO"
+      },
+      {
+        "id": "73861",
+        "full": "DZEMBI MAKOTO"
+      },
+      {
+        "id": "73829",
+        "full": "DZEMBI MICHI"
+      },
+      {
+        "id": "73862",
+        "full": "DZEMBI MICHIKO"
+      },
+      {
+        "id": "73832",
+        "full": "DZEMBI MITSU YUKI"
+      },
+      {
+        "id": "72252",
+        "full": "DZEMBI NAMIKO"
+      },
+      {
+        "id": "73814",
+        "full": "DZEMBI NATSUMI"
+      },
+      {
+        "id": "72299",
+        "full": "DZEMBI NAYKIRI"
+      },
+      {
+        "id": "77510",
+        "full": "DZEMBI NAYSY"
+      },
+      {
+        "id": "73358",
+        "full": "DZEMBI NESIN"
+      },
+      {
+        "id": "70952",
+        "full": "DZEMBI NESSEY"
+      },
+      {
+        "id": "73179",
+        "full": "DZEMBI NIKKO"
+      },
+      {
+        "id": "73812",
+        "full": "DZEMBI NOBUYUKI 2"
+      },
+      {
+        "id": "73813",
+        "full": "DZEMBI NODZOMI"
+      },
+      {
+        "id": "80056",
+        "full": "DZEMBI O-KAMI MARS"
+      },
+      {
+        "id": "80086",
+        "full": "DZEMBI O-SEYBO FRANKFURT FOX"
+      },
+      {
+        "id": "80057",
+        "full": "DZEMBI ODEKI MAMORU"
+      },
+      {
+        "id": "72297",
+        "full": "DZEMBI ODJI AIKA"
+      },
+      {
+        "id": "80058",
+        "full": "DZEMBI ODJI SATORU"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "67854",
+        "full": "RAION GO NARIMUNESOU MUTAI",
+        "slot": 2
+      },
+      {
+        "id": "65635",
+        "full": "BENIKOMACHI GO SEISHUUSOU MUTAI",
+        "slot": 3
+      },
+      {
+        "id": "67856",
+        "full": "SUZUTENRIKI GO BINGO KAMISHIMASOU",
+        "slot": 4
+      },
+      {
+        "id": "67855",
+        "full": "GINSEI GO GINZA KAWAKITA",
+        "slot": 5
+      },
+      {
+        "id": "65863",
+        "full": "TETSUAKI GO OOSHIMA TSUBAKIAN",
+        "slot": 6
+      },
+      {
+        "id": "65864",
+        "full": "YAYOI MOMOKA GO SEISHUUSOU MUTAI",
+        "slot": 7
+      },
+      {
+        "id": "65958",
+        "full": "TENSHOURIKI GO FUDOUGATAKI KENSHA",
+        "slot": 8
+      },
+      {
+        "id": "65959",
+        "full": "MISUZU GO IZUMISOU",
+        "slot": 9
+      },
+      {
+        "id": "67843",
+        "full": "IPPUKU NO YASU GO IPPUKUSOU",
+        "slot": 10
+      },
+      {
+        "id": "67848",
+        "full": "BENIHIMEKA GO SHUUEISOU",
+        "slot": 11
+      },
+      {
+        "id": "65865",
+        "full": "BENITETSURYUU GO HONJOU ARAKISOU",
+        "slot": 12
+      },
+      {
+        "id": "65629",
+        "full": "SUZUMYOUME GO OOSHIMA TSUBAKIAN",
+        "slot": 13
+      },
+      {
+        "id": "65866",
+        "full": "TETSU GO HONJOU ARAKISOU",
+        "slot": 14
+      },
+      {
+        "id": "65867",
+        "full": "HISAJO GO KANAGAWA SHIOKAZE",
+        "slot": 15
+      },
+      {
+        "id": "65961",
+        "full": "HOUNEN GO FUDOUGATAKI KENSHA",
+        "slot": 16
+      },
+      {
+        "id": "65962",
+        "full": "FUJITOYOHIME GO FUDOUGATAKI KENSHA",
+        "slot": 17
+      },
+      {
+        "id": "66555",
+        "full": "TENKAI GO DAITOU KURANOSOU",
+        "slot": 18
+      },
+      {
+        "id": "66556",
+        "full": "KAZUHIME GO IZUMISOU",
+        "slot": 19
+      },
+      {
+        "id": "66394",
+        "full": "BAKAN NO AOIRYUU GO CHOUSHUU NAITOUSOU",
+        "slot": 20
+      },
+      {
+        "id": "67844",
+        "full": "TENRIN NO YUUZUKI GO IPPUKUSOU",
+        "slot": 21
+      },
+      {
+        "id": "67849",
+        "full": "TESSHIN GO OOSAKA KARATO",
+        "slot": 22
+      },
+      {
+        "id": "67851",
+        "full": "SHUUEI NO UMEHANA GO SHUUEISOU",
+        "slot": 23
+      },
+      {
+        "id": "63209",
+        "full": "TETSU ARASHI GO HONJOU ARAKISOU",
+        "slot": 24
+      },
+      {
+        "id": "66422",
+        "full": "HANAKOCHOU GO HONJOU ARAKISOU",
+        "slot": 25
+      },
+      {
+        "id": "65834",
+        "full": "KOURIN GO SUZUWASOU",
+        "slot": 26
+      },
+      {
+        "id": "65889",
+        "full": "SEIMYOUME GO ETOU KENSHA",
+        "slot": 27
+      },
+      {
+        "id": "63972",
+        "full": "TETSUNISHIKI GO KAZANSOU",
+        "slot": 28
+      },
+      {
+        "id": "69767",
+        "full": "TETSUKOMACHI GO HONJOU ARAKISOU",
+        "slot": 29
+      },
+      {
+        "id": "69768",
+        "full": "RYUUGA GO KANAGAWA SHIOKAZE",
+        "slot": 30
+      },
+      {
+        "id": "69769",
+        "full": "BENIFUSA GO HAKODATE KAIKYOUSOU",
+        "slot": 31
+      }
+    ],
+    "updated": "2021-07-13"
+  },
+  {
+    "id": "72702",
+    "full": "VINNI MEADOW EMEY",
+    "breed": "Сиба",
+    "birth": "2018-10-03",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "VINNI MEADOW",
+    "father": "SAMURAIGIARDINIDIMEIJI",
+    "mother": "ETSU MAI NEKO",
+    "titles": [
+      "JUN CH RUSSIA, CH RUSSIA, CH RKF"
+    ],
+    "candidates": [],
+    "tests": [
+      "HD-A, ED-0, PATELLA 0/0, EYES CLEAR, GM1(Gangliosidosis) - Genotype N/N, GM2 - Genotype N/N"
+    ],
+    "photos": [
+      "pics/medium/2292/med_5c1bde46220de.jpg"
+    ],
+    "siblings": [
+      {
+        "id": "72710",
+        "full": "VINNI MEADOW ESHIRO"
+      },
+      {
+        "id": "72701",
+        "full": "VINNI MEADOW EVA"
+      },
+      {
+        "id": "72707",
+        "full": "VINNI MEADOW WASABI"
+      },
+      {
+        "id": "72708",
+        "full": "VINNI MEADOW WATABI"
+      },
+      {
+        "id": "72709",
+        "full": "VINNI MEADOW WINNER"
+      }
+    ],
+    "children": [
+      {
+        "id": "77866",
+        "full": "BRIGHT RAY ZARINA BRIGHT SOUL"
+      },
+      {
+        "id": "79801",
+        "full": "BRIGHT RAY ZEUS KAWAII"
+      },
+      {
+        "id": "76855",
+        "full": "BRIGHT RAY ZLATA PERSIAN GOLD"
+      },
+      {
+        "id": "81262",
+        "full": "DZEMBI AYKEN GABI"
+      },
+      {
+        "id": "82385",
+        "full": "DZEMBI SHIBUYA CINNABON"
+      },
+      {
+        "id": "82387",
+        "full": "DZEMBI SIGMA"
+      },
+      {
+        "id": "82454",
+        "full": "DZEMBI ULYBKA FORTUNY"
+      },
+      {
+        "id": "64027",
+        "full": "DZEMBI ADEL"
+      },
+      {
+        "id": "81263",
+        "full": "DZEMBI AKAI KANA"
+      },
+      {
+        "id": "74609",
+        "full": "DZEMBI AKI HINEYA"
+      },
+      {
+        "id": "76471",
+        "full": "DZEMBI AKI TENKO"
+      },
+      {
+        "id": "65736",
+        "full": "DZEMBI AMAYA"
+      },
+      {
+        "id": "71518",
+        "full": "DZEMBI ASKI"
+      },
+      {
+        "id": "73310",
+        "full": "DZEMBI AYANAMI"
+      },
+      {
+        "id": "78131",
+        "full": "DZEMBI BANKO II"
+      },
+      {
+        "id": "78132",
+        "full": "DZEMBI BANSEY HANA"
+      },
+      {
+        "id": "79565",
+        "full": "DZEMBI BAYSEY"
+      },
+      {
+        "id": "78130",
+        "full": "DZEMBI BEKKET"
+      },
+      {
+        "id": "78127",
+        "full": "DZEMBI BENDJIRO"
+      },
+      {
+        "id": "78128",
+        "full": "DZEMBI BIMO KABAYASI"
+      },
+      {
+        "id": "79566",
+        "full": "DZEMBI BISHUYO AKIO"
+      },
+      {
+        "id": "78129",
+        "full": "DZEMBI BLUM YUKI"
+      },
+      {
+        "id": "79564",
+        "full": "DZEMBI BRAYAN"
+      },
+      {
+        "id": "79567",
+        "full": "DZEMBI BUREIKO"
+      },
+      {
+        "id": "79568",
+        "full": "DZEMBI BYONSI"
+      },
+      {
+        "id": "80848",
+        "full": "DZEMBI CHERMIAN SHEDO"
+      },
+      {
+        "id": "80850",
+        "full": "DZEMBI CHESSA DJAJA"
+      },
+      {
+        "id": "80849",
+        "full": "DZEMBI CHIKO"
+      },
+      {
+        "id": "79631",
+        "full": "DZEMBI DJELSOMINO"
+      },
+      {
+        "id": "79286",
+        "full": "DZEMBI DJEM"
+      },
+      {
+        "id": "77040",
+        "full": "DZEMBI EDZAKARI"
+      },
+      {
+        "id": "77052",
+        "full": "DZEMBI EDZI KEIKO"
+      },
+      {
+        "id": "81400",
+        "full": "DZEMBI EIDJI"
+      },
+      {
+        "id": "77564",
+        "full": "DZEMBI EINSHTEIN"
+      },
+      {
+        "id": "77562",
+        "full": "DZEMBI EJDZHI"
+      },
+      {
+        "id": "77027",
+        "full": "DZEMBI EKEY HOKKU"
+      },
+      {
+        "id": "82128",
+        "full": "DZEMBI EKI DAYKITI"
+      },
+      {
+        "id": "77072",
+        "full": "DZEMBI EKO KIMIKO"
+      },
+      {
+        "id": "81401",
+        "full": "DZEMBI ELVIN"
+      },
+      {
+        "id": "77563",
+        "full": "DZEMBI ELVIS"
+      },
+      {
+        "id": "77567",
+        "full": "DZEMBI EMI ATARI"
+      },
+      {
+        "id": "77566",
+        "full": "DZEMBI EMILI"
+      },
+      {
+        "id": "77043",
+        "full": "DZEMBI ENA"
+      },
+      {
+        "id": "77561",
+        "full": "DZEMBI ENEY JOSHI"
+      },
+      {
+        "id": "81177",
+        "full": "DZEMBI ENGO TIM"
+      },
+      {
+        "id": "81209",
+        "full": "DZEMBI ERA II"
+      },
+      {
+        "id": "77051",
+        "full": "DZEMBI ERETORY DEYCHI"
+      },
+      {
+        "id": "77565",
+        "full": "DZEMBI ERI CHOU"
+      },
+      {
+        "id": "82483",
+        "full": "DZEMBI FABI SAYKO"
+      },
+      {
+        "id": "82484",
+        "full": "DZEMBI FELISSA"
+      },
+      {
+        "id": "79285",
+        "full": "DZEMBI FENSY"
+      },
+      {
+        "id": "79284",
+        "full": "DZEMBI FUBUKI MORI"
+      },
+      {
+        "id": "79283",
+        "full": "DZEMBI FUDJI YUKI"
+      },
+      {
+        "id": "79127",
+        "full": "DZEMBI FUDZIKO II"
+      },
+      {
+        "id": "82482",
+        "full": "DZEMBI FUMIKO II"
+      },
+      {
+        "id": "79113",
+        "full": "DZEMBI FUMISATO"
+      },
+      {
+        "id": "78277",
+        "full": "DZEMBI GABI KEYKO"
+      },
+      {
+        "id": "78276",
+        "full": "DZEMBI GAMAN NAJTO"
+      },
+      {
+        "id": "78275",
+        "full": "DZEMBI GANSO DAJDZI"
+      },
+      {
+        "id": "76937",
+        "full": "DZEMBI GARRI"
+      },
+      {
+        "id": "78261",
+        "full": "DZEMBI GEKKEN IREY"
+      },
+      {
+        "id": "76953",
+        "full": "DZEMBI GIN SUZU"
+      },
+      {
+        "id": "76955",
+        "full": "DZEMBI GINGA II"
+      },
+      {
+        "id": "76954",
+        "full": "DZEMBI GYUUKI"
+      },
+      {
+        "id": "77499",
+        "full": "DZEMBI HAKUHO TEODOR"
+      },
+      {
+        "id": "77438",
+        "full": "DZEMBI HARUKI SATORY"
+      },
+      {
+        "id": "77381",
+        "full": "DZEMBI HOSHIKO ROBIN"
+      },
+      {
+        "id": "77415",
+        "full": "DZEMBI HUGO"
+      },
+      {
+        "id": "81808",
+        "full": "DZEMBI IOKI KEYKO"
+      },
+      {
+        "id": "81809",
+        "full": "DZEMBI IOSHIKO MADOKA"
+      },
+      {
+        "id": "81810",
+        "full": "DZEMBI IZENAMI NAYSI"
+      },
+      {
+        "id": "79948",
+        "full": "DZEMBI KIN"
+      },
+      {
+        "id": "75498",
+        "full": "DZEMBI MADOKA AORI"
+      },
+      {
+        "id": "77131",
+        "full": "DZEMBI MARU"
+      },
+      {
+        "id": "77129",
+        "full": "DZEMBI MASASHI"
+      },
+      {
+        "id": "77130",
+        "full": "DZEMBI MATIS"
+      },
+      {
+        "id": "77128",
+        "full": "DZEMBI MESEJUKI"
+      },
+      {
+        "id": "75688",
+        "full": "DZEMBI MESEYOSHI"
+      },
+      {
+        "id": "80822",
+        "full": "DZEMBI MEZUMI"
+      },
+      {
+        "id": "77132",
+        "full": "DZEMBI MIRA"
+      },
+      {
+        "id": "80237",
+        "full": "DZEMBI NAIK"
+      },
+      {
+        "id": "79870",
+        "full": "DZEMBI NAJTO ODOKA"
+      },
+      {
+        "id": "80234",
+        "full": "DZEMBI NAOKI"
+      },
+      {
+        "id": "80239",
+        "full": "DZEMBI NATSUMI II"
+      },
+      {
+        "id": "81981",
+        "full": "DZEMBI NIKOYAKA"
+      },
+      {
+        "id": "80236",
+        "full": "DZEMBI NILS"
+      },
+      {
+        "id": "80238",
+        "full": "DZEMBI NISSAN"
+      },
+      {
+        "id": "81978",
+        "full": "DZEMBI NITSUKI"
+      },
+      {
+        "id": "81977",
+        "full": "DZEMBI NORAJO"
+      },
+      {
+        "id": "80235",
+        "full": "DZEMBI NORIS"
+      },
+      {
+        "id": "75679",
+        "full": "DZEMBI OKIJ"
+      },
+      {
+        "id": "75681",
+        "full": "DZEMBI ORIKA II"
+      },
+      {
+        "id": "75682",
+        "full": "DZEMBI OSAKA"
+      },
+      {
+        "id": "75680",
+        "full": "DZEMBI OTOMI"
+      },
+      {
+        "id": "76995",
+        "full": "DZEMBI REMUS"
+      },
+      {
+        "id": "75874",
+        "full": "DZEMBI REY"
+      },
+      {
+        "id": "77425",
+        "full": "DZEMBI RINDZAY JOSHIKO"
+      },
+      {
+        "id": "77274",
+        "full": "DZEMBI RIOKO CHERRY"
+      },
+      {
+        "id": "77439",
+        "full": "DZEMBI RITOKU JAMATO"
+      },
+      {
+        "id": "82221",
+        "full": "DZEMBI SAMURAI SADZUKARIMONO"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "68214",
+        "full": "SAMURAIGIARDINIDIMEIJI",
+        "slot": 2
+      },
+      {
+        "id": "70122",
+        "full": "ETSU MAI NEKO",
+        "slot": 3
+      },
+      {
+        "id": "66500",
+        "full": "AKIRYUU GO SHUN'YOU KENSHA",
+        "slot": 4
+      },
+      {
+        "id": "68215",
+        "full": "KAIHIME GO SHUN'YOU KENSHA",
+        "slot": 5
+      },
+      {
+        "id": "66476",
+        "full": "HANDZIMEMESITE FUUKAKU-NO ARU",
+        "slot": 6
+      },
+      {
+        "id": "67675",
+        "full": "HANDZIMEMESITE HARUKANA MIRAY",
+        "slot": 7
+      },
+      {
+        "id": "64019",
+        "full": "KUROTAMA GO G-TYPHOON.JR.JP",
+        "slot": 8
+      },
+      {
+        "id": "63337",
+        "full": "SEIRYUHIME GO SHUN'YOU KENSHA",
+        "slot": 9
+      },
+      {
+        "id": "63588",
+        "full": "KAIOU GO RYUUKYUU URUMA",
+        "slot": 10
+      },
+      {
+        "id": "67183",
+        "full": "KOI GO SHUN'YOU KENSHA",
+        "slot": 11
+      },
+      {
+        "id": "63699",
+        "full": "HANDZIMEMESITE HIROSHI",
+        "slot": 12
+      },
+      {
+        "id": "63711",
+        "full": "MARA-SHIMAS MICHI NARANUKOI",
+        "slot": 13
+      },
+      {
+        "id": "65086",
+        "full": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+        "slot": 14
+      },
+      {
+        "id": "65151",
+        "full": "HANDZIMEMESITE CHIZATO",
+        "slot": 15
+      },
+      {
+        "id": "64022",
+        "full": "KOKUHOU GO RYUUKYUU URUMA",
+        "slot": 16
+      },
+      {
+        "id": "64023",
+        "full": "ICHI NO KUROTENNYO GO ICHINO SHIROSOU",
+        "slot": 17
+      },
+      {
+        "id": "63338",
+        "full": "HACHIMONJI GO RYUUKYUU URUMA",
+        "slot": 18
+      },
+      {
+        "id": "63341",
+        "full": "KOUBAI GO RYUUKYUU URUMA",
+        "slot": 19
+      },
+      {
+        "id": "63339",
+        "full": "HACHIMAN GO RYUUKYUU URUMA",
+        "slot": 20
+      },
+      {
+        "id": "63590",
+        "full": "UMIHANA GO RYUUKYUU URUMA",
+        "slot": 21
+      },
+      {
+        "id": "63323",
+        "full": "WE-SEDSO XANAKONDA RIKU",
+        "slot": 22
+      },
+      {
+        "id": "63594",
+        "full": "ASO NO AKIHO GO TAKAYUUSOU",
+        "slot": 23
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 24
+      },
+      {
+        "id": "63700",
+        "full": "MARA-SHIMAS THE WARRIOR PRINCESS",
+        "slot": 25
+      },
+      {
+        "id": "63712",
+        "full": "MARA-SHIMAS ICHI KANA YUUSHI",
+        "slot": 26
+      },
+      {
+        "id": "65728",
+        "full": "MARA-SHIMAS STAND UP AND SHOUT",
+        "slot": 27
+      },
+      {
+        "id": "63550",
+        "full": "KYUURYUOU GO NOTO HEISEIAN",
+        "slot": 28
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 29
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 30
+      },
+      {
+        "id": "63549",
+        "full": "COPPERDOTS SHINKO",
+        "slot": 31
+      }
+    ],
+    "updated": "2020-07-20"
+  },
+  {
+    "id": "78169",
+    "full": "KHANAGATA UMARI DANRAN",
+    "breed": "Сиба",
+    "birth": "2021-08-01",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "KHANAGATA UMARI",
+    "father": "INISHIE NO FUKUTORA-GO BANGAICHISOU",
+    "mother": "KHANAGATA UMARI RISO VARIKIHIME",
+    "titles": [
+      "\"JUN CH RUSSIA.\""
+    ],
+    "candidates": [],
+    "tests": [
+      "patella 0/0. Т-1. GM1&GM2 - N/N, Ay/at, E/E, FLF -S/S, DM² - N/N, HUU - N/N, MH -N/N"
+    ],
+    "photos": [
+      "pics/medium/2443/med_6399a5bde51e9.jpg",
+      "pics/medium/2443/med_6399a62b344f7.jpg",
+      "pics/medium/2443/med_6399a66f63909.jpg"
+    ],
+    "siblings": [
+      {
+        "id": "78170",
+        "full": "KHANAGATA UMARI DARYA"
+      },
+      {
+        "id": "78168",
+        "full": "KHANAGATA UMARI DZHUNKIN"
+      }
+    ],
+    "children": [
+      {
+        "id": "82885",
+        "full": "DAICHI GO KADZEKAORU"
+      },
+      {
+        "id": "82886",
+        "full": "DAIFUKU GO KADZEKAORU"
+      },
+      {
+        "id": "82887",
+        "full": "DAIKI GO KADZEKAORU"
+      },
+      {
+        "id": "82888",
+        "full": "DAIKIRI GO KADZEKAORU"
+      },
+      {
+        "id": "82240",
+        "full": "KHANAGATA UMARI MAKIKO"
+      },
+      {
+        "id": "82241",
+        "full": "KHANAGATA UMARI MINAKO"
+      },
+      {
+        "id": "82239",
+        "full": "KHANAGATA UMARI MIYUZU"
+      },
+      {
+        "id": "82243",
+        "full": "KHANAGATA UMARI MIZUKI"
+      },
+      {
+        "id": "82408",
+        "full": "KHANAGATA UMARI PERSIK"
+      },
+      {
+        "id": "82244",
+        "full": "KHANAGATA UMARI PLUSHA"
+      },
+      {
+        "id": "81019",
+        "full": "KHANAGATA UMARI REIAKIRA"
+      },
+      {
+        "id": "81020",
+        "full": "KHANAGATA UMARI RIKA"
+      },
+      {
+        "id": "81021",
+        "full": "KHANAGATA UMARI RURI"
+      },
+      {
+        "id": "82406",
+        "full": "KHANAGATA UMARI TAISIYA"
+      },
+      {
+        "id": "82407",
+        "full": "KHANAGATA UMARI TAYRA"
+      },
+      {
+        "id": "82404",
+        "full": "KHANAGATA UMARI TOMOHIRO"
+      },
+      {
+        "id": "82405",
+        "full": "KHANAGATA UMARI TOMOKO"
+      },
+      {
+        "id": "80713",
+        "full": "VATASHI NO OMAMORI NAOMI"
+      },
+      {
+        "id": "80714",
+        "full": "VATASHI NO OMAMORI NAZOMI"
+      },
+      {
+        "id": "80710",
+        "full": "VATASHI NO OMAMORI NIKKO"
+      },
+      {
+        "id": "80711",
+        "full": "VATASHI NO OMAMORI NISHIKI"
+      },
+      {
+        "id": "80712",
+        "full": "VATASHI NO OMAMORI NOBUYUKI"
+      },
+      {
+        "id": "80715",
+        "full": "VATASHI NO OMAMORI NORIKO"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "73525",
+        "full": "INISHIE NO FUKUTORA-GO BANGAICHISOU",
+        "slot": 2
+      },
+      {
+        "id": "75015",
+        "full": "KHANAGATA UMARI RISO VARIKIHIME",
+        "slot": 3
+      },
+      {
+        "id": "70283",
+        "full": "BENITORA GO KYUUSHUU ASAGIRISOU",
+        "slot": 4
+      },
+      {
+        "id": "72915",
+        "full": "KORAN GO KYOUTO KIKYOUAN",
+        "slot": 5
+      },
+      {
+        "id": "67869",
+        "full": "AWA NO RIKIOU GO ASHUU OOTANISOU",
+        "slot": 6
+      },
+      {
+        "id": "67195",
+        "full": "AKATSUKI VAKIHIME",
+        "slot": 7
+      },
+      {
+        "id": "70691",
+        "full": "BENISHOUOU GO BIZEN SAKURAYAMASOU",
+        "slot": 8
+      },
+      {
+        "id": "70286",
+        "full": "BIZEN BENIZAKURAHIME GO BIZEN SAKURAYAMASOU",
+        "slot": 9
+      },
+      {
+        "id": "67897",
+        "full": "FUKUTENRIKI GO BINGO KASHIMASOU",
+        "slot": 10
+      },
+      {
+        "id": "72917",
+        "full": "HONAMI GO OOHARANOSOU",
+        "slot": 11
+      },
+      {
+        "id": "67870",
+        "full": "AWA NO RYUUOU GO ASHUU OOTANISOU",
+        "slot": 12
+      },
+      {
+        "id": "67876",
+        "full": "RISA GO SHIMANAMISOU",
+        "slot": 13
+      },
+      {
+        "id": "65906",
+        "full": "RAIJINOU GO SANUKI MIZUMOTOSOU",
+        "slot": 14
+      },
+      {
+        "id": "64444",
+        "full": "SHINKOUHIME GO KUNIYASUSOU (KUNITAISOU)",
+        "slot": 15
+      },
+      {
+        "id": "68103",
+        "full": "BENIOUMARU GO FUKUYAMA HIJIRI",
+        "slot": 16
+      },
+      {
+        "id": "70285",
+        "full": "GINKYOU NO CHIAKI GO ICHI NO SHIROSOU",
+        "slot": 17
+      },
+      {
+        "id": "68103",
+        "full": "BENIOUMARU GO FUKUYAMA HIJIRI",
+        "slot": 18
+      },
+      {
+        "id": "70287",
+        "full": "HYUUGA NO BENIZAKURA GO HYUUGA AKAESOU",
+        "slot": 19
+      },
+      {
+        "id": "65958",
+        "full": "TENSHOURIKI GO FUDOUGATAKI KENSHA",
+        "slot": 20
+      },
+      {
+        "id": "67143",
+        "full": "KUROYURI GO BINGO KASHIMASOU",
+        "slot": 21
+      },
+      {
+        "id": "72922",
+        "full": "KUROTEMMARU GO BINGO KASHIMASOU",
+        "slot": 22
+      },
+      {
+        "id": "72921",
+        "full": "KUROYURI GO HARIMA RYOUNOU",
+        "slot": 23
+      },
+      {
+        "id": "67871",
+        "full": "ICHIRYUU GO ASHUU OOTANISOU",
+        "slot": 24
+      },
+      {
+        "id": "67872",
+        "full": "OUGON NO BENIME GO SHIKOKU OUGONSOU",
+        "slot": 25
+      },
+      {
+        "id": "65646",
+        "full": "DAIGOROU ZAKURA GO ECHIZEN KUZURYUUSOU",
+        "slot": 26
+      },
+      {
+        "id": "67877",
+        "full": "AKANE GO SHIMANAMISOU",
+        "slot": 27
+      },
+      {
+        "id": "65825",
+        "full": "KOUJINRYUU GO TOSA KUROSHIOSOU",
+        "slot": 28
+      },
+      {
+        "id": "65907",
+        "full": "SAKURAHIME GO SANUKI MIZUMOTOSOU",
+        "slot": 29
+      },
+      {
+        "id": "64445",
+        "full": "KAZAARASHI GO KUNIYASUSOU (KUNITAISOU)",
+        "slot": 30
+      },
+      {
+        "id": "64446",
+        "full": "HANA GO KUNIYASUSOU (KINITAISOU)",
+        "slot": 31
+      }
+    ],
+    "updated": "2022-12-14"
+  },
+  {
+    "id": "76289",
+    "full": "WORLD GLORY NAUTILUS",
+    "breed": "Сиба",
+    "birth": "2020-07-03",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "WORLD GLORY",
+    "father": "KENLINE LOVE ME TENDER",
+    "mother": "KIMIKO SACHIO RIKA FOR WORLD GLORI",
+    "titles": [],
+    "candidates": [],
+    "tests": [
+      "GM1 - N/N, GM2 - N/N, Ay/Ay, EE, S - N/N, FLF - S/S, Full Dentition, eyes clear, T1, patella 0/0, NW-T"
+    ],
+    "photos": [
+      "pics/medium/2400/med_6855a8cbca8db.jpg",
+      "pics/medium/2400/med_6855a8d9153f2.jpg",
+      "pics/medium/2250/med_68e8045a39d25.jpg"
+    ],
+    "siblings": [
+      {
+        "id": "75876",
+        "full": "WORLD GLORY NAOMI"
+      },
+      {
+        "id": "79796",
+        "full": "WORLD GLORY NIKE"
+      },
+      {
+        "id": "79785",
+        "full": "WORLD GLORY NIRVANA"
+      },
+      {
+        "id": "79786",
+        "full": "WORLD GLORY NON STOP"
+      },
+      {
+        "id": "78206",
+        "full": "WORLD GLORY NUMBER ONE"
+      }
+    ],
+    "children": [
+      {
+        "id": "79370",
+        "full": "AKAMARU S VERSHIN SAYAN"
+      },
+      {
+        "id": "79369",
+        "full": "AKEMI S VERSHIN SAYAN"
+      },
+      {
+        "id": "80759",
+        "full": "AYAKA S VERSHIN SAYAN"
+      },
+      {
+        "id": "79787",
+        "full": "AZUMI S VERSHIN SAYAN"
+      },
+      {
+        "id": "81489",
+        "full": "BAILU S VERSHIN SAYAN"
+      },
+      {
+        "id": "81488",
+        "full": "BANRYUU S VERSHIN SAYAN"
+      },
+      {
+        "id": "81486",
+        "full": "BYAKUREN S VERSHIN SAYAN"
+      },
+      {
+        "id": "83472",
+        "full": "MALFOY"
+      },
+      {
+        "id": "83470",
+        "full": "MARSHMALLOW"
+      },
+      {
+        "id": "83469",
+        "full": "MAVERICK TYSON"
+      },
+      {
+        "id": "83471",
+        "full": "MIAMI SHAKE"
+      },
+      {
+        "id": "83468",
+        "full": "MY LOVE GAGARIN"
+      },
+      {
+        "id": "83783",
+        "full": "NARUTO TARO NINJA SPIRIT"
+      },
+      {
+        "id": "83785",
+        "full": "NATSUKI SABURO STRONG NUT"
+      },
+      {
+        "id": "83784",
+        "full": "NIKKO KOJI FOUND ITS ZEN"
+      },
+      {
+        "id": "81051",
+        "full": "PAKITO IZ ALEKONA"
+      },
+      {
+        "id": "81043",
+        "full": "PINK PANTHER IZ ALEKONA"
+      },
+      {
+        "id": "81050",
+        "full": "PORSCHE IZ ALEKONA"
+      },
+      {
+        "id": "81049",
+        "full": "PRADA IZ ALEKONA"
+      },
+      {
+        "id": "81039",
+        "full": "PRESLEY ELVIS AARON IZ ALEKONA"
+      },
+      {
+        "id": "83427",
+        "full": "RAY SUNSHINE IKIGAI"
+      },
+      {
+        "id": "83428",
+        "full": "RICH SOUL SHOUGANAI"
+      },
+      {
+        "id": "82640",
+        "full": "SAMURAI HIDDEN DRAGON"
+      },
+      {
+        "id": "82641",
+        "full": "SANUKI CROUCHING TIGER"
+      },
+      {
+        "id": "84313",
+        "full": "TAKANAMI SEISHIN"
+      },
+      {
+        "id": "81983",
+        "full": "UL'RIK AKAI"
+      },
+      {
+        "id": "81985",
+        "full": "ULIRIKA IERO"
+      },
+      {
+        "id": "81986",
+        "full": "UMA TURMAN KAMOMIRU"
+      },
+      {
+        "id": "81982",
+        "full": "UMINO KOE KIANU"
+      },
+      {
+        "id": "81984",
+        "full": "URFEYA MAMORI TAI"
+      },
+      {
+        "id": "82825",
+        "full": "VANGETSU S VERSHIN SAYAN"
+      },
+      {
+        "id": "82826",
+        "full": "VARENA S VERSHIN SAYAN"
+      },
+      {
+        "id": "82827",
+        "full": "VASABI S VERSHIN SAYAN"
+      },
+      {
+        "id": "79790",
+        "full": "WORLD GLORY ABRIKOS"
+      },
+      {
+        "id": "79788",
+        "full": "WORLD GLORY ATAMAN"
+      },
+      {
+        "id": "79789",
+        "full": "WORLD GLORY AVANGARD"
+      },
+      {
+        "id": "83250",
+        "full": "WORLD GLORY HARIZMA"
+      },
+      {
+        "id": "83252",
+        "full": "WORLD GLORY HATIKO"
+      },
+      {
+        "id": "83251",
+        "full": "WORLD GLORY HIKIYO"
+      },
+      {
+        "id": "83253",
+        "full": "WORLD GLORY HIRO"
+      },
+      {
+        "id": "83254",
+        "full": "WORLD GLORY HUGO"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "74058",
+        "full": "KENLINE LOVE ME TENDER",
+        "slot": 2
+      },
+      {
+        "id": "73569",
+        "full": "KIMIKO SACHIO RIKA FOR WORLD GLORI",
+        "slot": 3
+      },
+      {
+        "id": "72525",
+        "full": "HIKAY'S TOP DOLLAR AT KENLINE",
+        "slot": 4
+      },
+      {
+        "id": "69474",
+        "full": "HANDZIMEMESITE RAIMU",
+        "slot": 5
+      },
+      {
+        "id": "70418",
+        "full": "UN KABI DZEI CRIMEAN KHAN",
+        "slot": 6
+      },
+      {
+        "id": "70863",
+        "full": "RUNNER STAR MICHIKO KIMIKO SACHIO",
+        "slot": 7
+      },
+      {
+        "id": "69029",
+        "full": "COPPERDOTS ONE TO WATCH AT HIKAY'S",
+        "slot": 8
+      },
+      {
+        "id": "69037",
+        "full": "COPPERDOTS AKI KAZE HIME AT HIKAY'S",
+        "slot": 9
+      },
+      {
+        "id": "65640",
+        "full": "HANDZIMEMESITE O-RAYDON",
+        "slot": 10
+      },
+      {
+        "id": "68090",
+        "full": "HANDZIMEMESITE MABUSII HODONO UCUKUSISA",
+        "slot": 11
+      },
+      {
+        "id": "65086",
+        "full": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+        "slot": 12
+      },
+      {
+        "id": "67214",
+        "full": "RIKKI-TIKKI CRIMEAN KHAN",
+        "slot": 13
+      },
+      {
+        "id": "65097",
+        "full": "HANDZIMEMESITE BLACK DIAMANT",
+        "slot": 14
+      },
+      {
+        "id": "66962",
+        "full": "FUSAMI YOSHI RUNNER STAR GO FROM HACHIMANTAI",
+        "slot": 15
+      },
+      {
+        "id": "69030",
+        "full": "TOUSHIN NO TAIRA GO KISHUU TOUSHINSOU",
+        "slot": 16
+      },
+      {
+        "id": "69032",
+        "full": "COPPERDOTS BEIKOKU ICHIBAN",
+        "slot": 17
+      },
+      {
+        "id": "69038",
+        "full": "COPPERDOTS TENICHIRYU ZENHAI",
+        "slot": 18
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 19
+      },
+      {
+        "id": "65086",
+        "full": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+        "slot": 20
+      },
+      {
+        "id": "65151",
+        "full": "HANDZIMEMESITE CHIZATO",
+        "slot": 21
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 22
+      },
+      {
+        "id": "63711",
+        "full": "MARA-SHIMAS MICHI NARANUKOI",
+        "slot": 23
+      },
+      {
+        "id": "63550",
+        "full": "KYUURYUOU GO NOTO HEISEIAN",
+        "slot": 24
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 25
+      },
+      {
+        "id": "65632",
+        "full": "AKI GO YOU DJENIMA",
+        "slot": 26
+      },
+      {
+        "id": "65936",
+        "full": "AMIKO VASILYEV OSTROV",
+        "slot": 27
+      },
+      {
+        "id": "63200",
+        "full": "JUHOU GO KUWANA MITOMOSOU",
+        "slot": 28
+      },
+      {
+        "id": "63541",
+        "full": "MARA-SHIMAS MAMI REIGAI",
+        "slot": 29
+      },
+      {
+        "id": "63969",
+        "full": "KAREI NO TENKOU GO SHIKOUEN",
+        "slot": 30
+      },
+      {
+        "id": "63976",
+        "full": "TENJIN NO HARUKAZE GO KAISE FARM JP",
+        "slot": 31
+      }
+    ],
+    "updated": "2026-11-17"
+  },
+  {
+    "id": "79530",
+    "full": "EXCELIGMOS SHARK",
+    "breed": "Сиба",
+    "birth": "2022-05-11",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "EXCELIGMOS",
+    "father": "HANAGASUMI LEGOLAS FOR EXCELIGMOS",
+    "mother": "EXCELIGMOS SAME KENSIN",
+    "titles": [],
+    "candidates": [],
+    "tests": [
+      "T1, patella 0/0, GM1/GM2 - N/N, AyAt, EE, locus S - N/N, locus I - I/I, FLF - S/S, HD-A, ED-0"
+    ],
+    "photos": [
+      "pics/medium/2418/med_677bb691b4d23.jpeg",
+      "pics/medium/2418/med_677bb6caae15b.jpeg",
+      "pics/medium/2418/med_677bcef03492d.jpeg"
+    ],
+    "siblings": [
+      {
+        "id": "79531",
+        "full": "EXCELIGMOS SHADOW"
+      }
+    ],
+    "children": [
+      {
+        "id": "83493",
+        "full": "MOON ECLIPSE IKAR"
+      },
+      {
+        "id": "83494",
+        "full": "MOON ECLIPSE IONA"
+      },
+      {
+        "id": "83495",
+        "full": "MOON ECLIPSE IRIS"
+      },
+      {
+        "id": "81319",
+        "full": "VOLSHEBNAYA SKAZKA KAISIN"
+      },
+      {
+        "id": "81631",
+        "full": "VOLSHEBNAYA SKAZKA KAIZER"
+      },
+      {
+        "id": "82565",
+        "full": "VOLSHEBNAYA SKAZKA KIT KAT"
+      },
+      {
+        "id": "72579",
+        "full": "VOLSHEBNAYA SKAZKA KUPER"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "74508",
+        "full": "HANAGASUMI LEGOLAS FOR EXCELIGMOS",
+        "slot": 2
+      },
+      {
+        "id": "73074",
+        "full": "EXCELIGMOS SAME KENSIN",
+        "slot": 3
+      },
+      {
+        "id": "73154",
+        "full": "MEISHUU NO KARYUU GO SEIRYUU HASHIMOTOSOU",
+        "slot": 4
+      },
+      {
+        "id": "71651",
+        "full": "INARI OKAMI AI HOSHI",
+        "slot": 5
+      },
+      {
+        "id": "68922",
+        "full": "AKATSUKI FUKEYTAKA",
+        "slot": 6
+      },
+      {
+        "id": "69688",
+        "full": "EXCELIGMOS BRILLIANT BATTERFLY",
+        "slot": 7
+      },
+      {
+        "id": "67897",
+        "full": "FUKUTENRIKI GO BINGO KASHIMASOU",
+        "slot": 8
+      },
+      {
+        "id": "73155",
+        "full": "KOHARUHIME GO TAKAMAROSOU",
+        "slot": 9
+      },
+      {
+        "id": "70153",
+        "full": "MEISHUU NO MASATORA GO SEIRYUU HASHIMOTOSOU",
+        "slot": 10
+      },
+      {
+        "id": "69816",
+        "full": "TANRAY KIMIKO",
+        "slot": 11
+      },
+      {
+        "id": "66464",
+        "full": "ASAHITAKA GO SANUKI MIZUMOTOSOU",
+        "slot": 12
+      },
+      {
+        "id": "65645",
+        "full": "KOUJIN SAKURAME GO SANUKI MIZUMOTOSOU",
+        "slot": 13
+      },
+      {
+        "id": "64493",
+        "full": "SENKAI GO SHUN'YOU KENSHA",
+        "slot": 14
+      },
+      {
+        "id": "63685",
+        "full": "BI WA KOFUKU WO MOTORASU",
+        "slot": 15
+      },
+      {
+        "id": "65958",
+        "full": "TENSHOURIKI GO FUDOUGATAKI KENSHA",
+        "slot": 16
+      },
+      {
+        "id": "67143",
+        "full": "KUROYURI GO BINGO KASHIMASOU",
+        "slot": 17
+      },
+      {
+        "id": "70692",
+        "full": "CHIYO NO BENITORA GO HIROSIMA HOKUSANSOU",
+        "slot": 18
+      },
+      {
+        "id": "73156",
+        "full": "CHIYOHIME GO IWAKUNI IMADASOU",
+        "slot": 19
+      },
+      {
+        "id": "68621",
+        "full": "SANUKI NO RYUUKO GO SANUKI MIZUMOTOSOU",
+        "slot": 20
+      },
+      {
+        "id": "70157",
+        "full": "MASAMI NO HAKUSAN FURUICHISOU",
+        "slot": 21
+      },
+      {
+        "id": "68021",
+        "full": "TENHOURYUU GO BINGO FUJITANISOU",
+        "slot": 22
+      },
+      {
+        "id": "68306",
+        "full": "TANRAY ETSU",
+        "slot": 23
+      },
+      {
+        "id": "66465",
+        "full": "ASAHI GO MURAKAMI SAKURAGAOKA KENSHA",
+        "slot": 24
+      },
+      {
+        "id": "66472",
+        "full": "BENIRYUUHIME GO SANUKI MIZUMOTOSOU",
+        "slot": 25
+      },
+      {
+        "id": "65646",
+        "full": "DAIGOROU ZAKURA GO ECHIZEN KUZURYUUSOU",
+        "slot": 26
+      },
+      {
+        "id": "65647",
+        "full": "KOUJINHIME GO SANUKI MIZUMOTOSOU",
+        "slot": 27
+      },
+      {
+        "id": "63588",
+        "full": "KAIOU GO RYUUKYUU URUMA",
+        "slot": 28
+      },
+      {
+        "id": "64486",
+        "full": "MIYUKI GO G-TYPHOON.JR.JP",
+        "slot": 29
+      },
+      {
+        "id": "63624",
+        "full": "KAZE NO TAKISAKURAOU GO YOKOHAMA ATSUMI",
+        "slot": 30
+      },
+      {
+        "id": "63198",
+        "full": "VORMUND SHIBETSU AKAKO",
+        "slot": 31
+      }
+    ],
+    "updated": "2025-10-21"
+  },
+  {
+    "id": "77839",
+    "full": "TERRA ASTREYA EIKO KEZUHIRO",
+    "breed": "Сиба",
+    "birth": "2021-08-16",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "TERRA ASTREYA",
+    "father": "TERRA ASTREYA RYUUGENMARU",
+    "mother": "TOYOKHARA SHIBA PEARL OF LOVE",
+    "titles": [
+      "JCH RKF, JCH RUS, CH RUS, CH RKF"
+    ],
+    "candidates": [],
+    "tests": [
+      "HD-А, ED-0, Patella 0/0, Eyes clear, GM1 - N/N, GM2 - N/N, ay/ay, E/E, No long coat carrier S/S, BT - 1"
+    ],
+    "photos": [],
+    "siblings": [
+      {
+        "id": "77838",
+        "full": "TERRA ASTREYA EIJI RYUU"
+      },
+      {
+        "id": "77840",
+        "full": "TERRA ASTREYA EIMI TEKERA"
+      },
+      {
+        "id": "77837",
+        "full": "TERRA ASTREYA ERI SHINICHI"
+      },
+      {
+        "id": "77841",
+        "full": "TERRA ASTREYA ETSUKO JUNA"
+      }
+    ],
+    "children": [
+      {
+        "id": "82652",
+        "full": "ALAIA STAR CLYDE"
+      },
+      {
+        "id": "82558",
+        "full": "ALAIA STAR IKARI"
+      },
+      {
+        "id": "82559",
+        "full": "ALAIA STAR ILAY"
+      },
+      {
+        "id": "82556",
+        "full": "ALAIA STAR IRISKA"
+      },
+      {
+        "id": "82557",
+        "full": "ALAIA STAR IZMIR"
+      },
+      {
+        "id": "82790",
+        "full": "ALAIA STAR LAURA"
+      },
+      {
+        "id": "82710",
+        "full": "ALAIA STAR LORD"
+      },
+      {
+        "id": "82711",
+        "full": "ALAIA STAR LUIGI"
+      },
+      {
+        "id": "82791",
+        "full": "ALAIA STAR LUXE"
+      },
+      {
+        "id": "83309",
+        "full": "ALAIA STAR MELVIN"
+      },
+      {
+        "id": "83312",
+        "full": "ALAIA STAR MICKEY"
+      },
+      {
+        "id": "84394",
+        "full": "ALAIA STAR OMOIKIRI"
+      },
+      {
+        "id": "83310",
+        "full": "ALAIA STAR ONYX"
+      },
+      {
+        "id": "83555",
+        "full": "ALAIA STAR PIPER"
+      },
+      {
+        "id": "83554",
+        "full": "ALAIA STAR POTAP"
+      },
+      {
+        "id": "83557",
+        "full": "ALAIA STAR PRINCESS"
+      },
+      {
+        "id": "82552",
+        "full": "ALAIA STAR ZEFIR"
+      },
+      {
+        "id": "82555",
+        "full": "ALAIA STAR ZEIN"
+      },
+      {
+        "id": "82553",
+        "full": "ALAIA STAR ZEVS"
+      },
+      {
+        "id": "82554",
+        "full": "ALAIA STAR ZIDAN"
+      },
+      {
+        "id": "82536",
+        "full": "DAIQUIRI SWEET DREAM"
+      },
+      {
+        "id": "82534",
+        "full": "DENIS RED DRAGON"
+      },
+      {
+        "id": "82535",
+        "full": "DOLCHE VITA FOREVER"
+      },
+      {
+        "id": "82544",
+        "full": "GRAND INFINITY BARBIE"
+      },
+      {
+        "id": "82543",
+        "full": "GRAND INFINITY BECKHAM"
+      },
+      {
+        "id": "82545",
+        "full": "GRAND INFINITY BENTLEY"
+      },
+      {
+        "id": "82546",
+        "full": "GRAND INFINITY BUGATTI"
+      },
+      {
+        "id": "82551",
+        "full": "GRAND INFINITY VICTORIA"
+      },
+      {
+        "id": "82550",
+        "full": "GRAND INFINITY WASABI"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "73874",
+        "full": "TERRA ASTREYA RYUUGENMARU",
+        "slot": 2
+      },
+      {
+        "id": "73656",
+        "full": "TOYOKHARA SHIBA PEARL OF LOVE",
+        "slot": 3
+      },
+      {
+        "id": "67001",
+        "full": "KUROMITSU NO MUSASHI GO HOKKAI KUROMITSUSOU",
+        "slot": 4
+      },
+      {
+        "id": "71282",
+        "full": "TERRA ASTREYA IJIRI NO BENIHIME",
+        "slot": 5
+      },
+      {
+        "id": "67001",
+        "full": "KUROMITSU NO MUSASHI GO HOKKAI KUROMITSUSOU",
+        "slot": 6
+      },
+      {
+        "id": "68512",
+        "full": "KAGA NO FUUKA GO SAPPORO KAGASOU",
+        "slot": 7
+      },
+      {
+        "id": "66994",
+        "full": "KUSHIRO NO GEN GO KUSHIRO NUNOMESOU",
+        "slot": 8
+      },
+      {
+        "id": "66995",
+        "full": "MASANISHIKIHIME GO HOKKAI KUROMITSUSOU",
+        "slot": 9
+      },
+      {
+        "id": "70741",
+        "full": "BENI NO HOMARE GO TOSA MACHIDASOU",
+        "slot": 10
+      },
+      {
+        "id": "68926",
+        "full": "TERRA ASTREYA GENKI MUSUME",
+        "slot": 11
+      },
+      {
+        "id": "66994",
+        "full": "KUSHIRO NO GEN GO KUSHIRO NUNOMESOU",
+        "slot": 12
+      },
+      {
+        "id": "66995",
+        "full": "MASANISHIKIHIME GO HOKKAI KUROMITSUSOU",
+        "slot": 13
+      },
+      {
+        "id": "68510",
+        "full": "FUUGA GO OWARI HIROMISOU",
+        "slot": 14
+      },
+      {
+        "id": "68511",
+        "full": "SHUUREI GO YUKAWA AIKENSHA",
+        "slot": 15
+      },
+      {
+        "id": "66989",
+        "full": "SHUUKAICHIMARU GO SANUKI MIZUMOTOSOU",
+        "slot": 16
+      },
+      {
+        "id": "66991",
+        "full": "RANHIME GO SANUKI MIZUMOTOSOU",
+        "slot": 17
+      },
+      {
+        "id": "66988",
+        "full": "TSURUMATSU GO SANUKI MIZUMOTOSOU",
+        "slot": 18
+      },
+      {
+        "id": "66996",
+        "full": "MASAYUKIHIME GO SANUKI MIZUMOTOSOU",
+        "slot": 19
+      },
+      {
+        "id": "70691",
+        "full": "BENISHOUOU GO BIZEN SAKURAYAMASOU",
+        "slot": 20
+      },
+      {
+        "id": "70723",
+        "full": "BENIYURI GO TOSA MACHIDASOU",
+        "slot": 21
+      },
+      {
+        "id": "67271",
+        "full": "TERRA ASTREYA AKIRA ICHIRO",
+        "slot": 22
+      },
+      {
+        "id": "66495",
+        "full": "DEMISHSTAR SHINKO ROMI",
+        "slot": 23
+      },
+      {
+        "id": "66989",
+        "full": "SHUUKAICHIMARU GO SANUKI MIZUMOTOSOU",
+        "slot": 24
+      },
+      {
+        "id": "66991",
+        "full": "RANHIME GO SANUKI MIZUMOTOSOU",
+        "slot": 25
+      },
+      {
+        "id": "66988",
+        "full": "TSURUMATSU GO SANUKI MIZUMOTOSOU",
+        "slot": 26
+      },
+      {
+        "id": "66996",
+        "full": "MASAYUKIHIME GO SANUKI MIZUMOTOSOU",
+        "slot": 27
+      },
+      {
+        "id": "68548",
+        "full": "KAZEMARU GO SHOUNAN MAEDASOU",
+        "slot": 28
+      },
+      {
+        "id": "68549",
+        "full": "NATSU GO OWARI HIROMISOU",
+        "slot": 29
+      },
+      {
+        "id": "68552",
+        "full": "SEKIRYUU GO SAITAMA KATOU",
+        "slot": 30
+      },
+      {
+        "id": "68555",
+        "full": "NAOHIME GO HOKUTO INAGAWASOU",
+        "slot": 31
+      }
+    ],
+    "updated": "2025-01-08"
+  },
+  {
+    "id": "79472",
+    "full": "KIMIKO SACHIO SAIVAI RUNNER STAR",
+    "breed": "Сиба",
+    "birth": "2021-03-14",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "country": "Россия",
+    "kennel": "KIMIKO SACHIO",
+    "father": "UN KABI DZEI CRIMEAN KHAN",
+    "mother": "RUNNER STAR KOGANE HANA KIMIKO SACHIO",
+    "titles": [
+      "CH RKF, CH RUS, CH CLUB, GCH RUS, CH BELARUS"
+    ],
+    "candidates": [],
+    "tests": [
+      "Patella 0/0"
+    ],
+    "photos": [
+      "pics/medium/2418/med_6932c103758c7.jpeg",
+      "pics/medium/2418/med_6932c10df37d0.jpeg"
+    ],
+    "siblings": [
+      {
+        "id": "82162",
+        "full": "KIMIKO SACHIO SAGA DO IT KIREY KAZOKU"
+      }
+    ],
+    "children": [
+      {
+        "id": "84273",
+        "full": "FIREDANCING DARING HEART"
+      },
+      {
+        "id": "84274",
+        "full": "FIREDANCING DAYLIGHT KISS"
+      },
+      {
+        "id": "84275",
+        "full": "FIREDANCING DREAMING ABOUT YOU"
+      },
+      {
+        "id": "84276",
+        "full": "FIREDANCING DUSTY PINK SKIES"
+      },
+      {
+        "id": "83448",
+        "full": "VAKAI MITSU SO ZVEZDNOGO PUTI"
+      },
+      {
+        "id": "84032",
+        "full": "VANGETSU SO ZVEZDNOGO PUTI"
+      },
+      {
+        "id": "84033",
+        "full": "VIORI SO ZVEZDNOGO PUTI"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "70418",
+        "full": "UN KABI DZEI CRIMEAN KHAN",
+        "slot": 2
+      },
+      {
+        "id": "76793",
+        "full": "RUNNER STAR KOGANE HANA KIMIKO SACHIO",
+        "slot": 3
+      },
+      {
+        "id": "65086",
+        "full": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+        "slot": 4
+      },
+      {
+        "id": "67214",
+        "full": "RIKKI-TIKKI CRIMEAN KHAN",
+        "slot": 5
+      },
+      {
+        "id": "70950",
+        "full": "HIKAY'S TOUGH AT THE TOP",
+        "slot": 6
+      },
+      {
+        "id": "73452",
+        "full": "RUNNER STAR HARETA HANA",
+        "slot": 7
+      },
+      {
+        "id": "63550",
+        "full": "KYUURYUOU GO NOTO HEISEIAN",
+        "slot": 8
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 9
+      },
+      {
+        "id": "65632",
+        "full": "AKI GO YOU DJENIMA",
+        "slot": 10
+      },
+      {
+        "id": "65936",
+        "full": "AMIKO VASILYEV OSTROV",
+        "slot": 11
+      },
+      {
+        "id": "69029",
+        "full": "COPPERDOTS ONE TO WATCH AT HIKAY'S",
+        "slot": 12
+      },
+      {
+        "id": "69037",
+        "full": "COPPERDOTS AKI KAZE HIME AT HIKAY'S",
+        "slot": 13
+      },
+      {
+        "id": "68694",
+        "full": "TENKEY GO SHUN'YOU KENSHA",
+        "slot": 14
+      },
+      {
+        "id": "68670",
+        "full": "RUNNER STAR ARISHA",
+        "slot": 15
+      },
+      {
+        "id": "63551",
+        "full": "HIBIKI GO HAKUSAN YOSHINOSOU",
+        "slot": 16
+      },
+      {
+        "id": "63554",
+        "full": "SAKURYURIHIME GO DENEN KAWASAKISOU",
+        "slot": 17
+      },
+      {
+        "id": "63714",
+        "full": "HIROSE NO SHOUGUN GO ENSHUU HIROSESOU",
+        "slot": 18
+      },
+      {
+        "id": "63555",
+        "full": "SHIZUKU GO YAMATO SHINZANSOU",
+        "slot": 19
+      },
+      {
+        "id": "65383",
+        "full": "ITOOSHI GO SHUN'YOU KENSHA",
+        "slot": 20
+      },
+      {
+        "id": "63594",
+        "full": "ASO NO AKIHO GO TAKAYUUSOU",
+        "slot": 21
+      },
+      {
+        "id": "65617",
+        "full": "DAICHI GO SHUN'YOU KENSHA",
+        "slot": 22
+      },
+      {
+        "id": "65249",
+        "full": "HANDZIMEMESITE OMACHA",
+        "slot": 23
+      },
+      {
+        "id": "69030",
+        "full": "TOUSHIN NO TAIRA GO KISHUU TOUSHINSOU",
+        "slot": 24
+      },
+      {
+        "id": "69032",
+        "full": "COPPERDOTS BEIKOKU ICHIBAN",
+        "slot": 25
+      },
+      {
+        "id": "69038",
+        "full": "COPPERDOTS TENICHIRYU ZENHAI",
+        "slot": 26
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 27
+      },
+      {
+        "id": "68695",
+        "full": "RYUU NO HANAWAZURAI GO SHUN'YOU KENSHA",
+        "slot": 28
+      },
+      {
+        "id": "63989",
+        "full": "AIKOHIME GO SHUN'YOU KENSHA",
+        "slot": 29
+      },
+      {
+        "id": "68666",
+        "full": "KAISHINRYUU GO KISHUU KOBORISOU",
+        "slot": 30
+      },
+      {
+        "id": "67890",
+        "full": "HANDZIMEMESITE GINZA RUNNER STAR",
+        "slot": 31
+      }
+    ],
+    "updated": "2026-05-22"
+  },
+  {
+    "id": "77966",
+    "full": "HIME YUKIKO OT KOVALNITSKOY",
+    "breed": "Сиба",
+    "birth": "2017-02-17",
+    "sex": "Сука",
+    "color": "Рыжий",
+    "residence": "Россия",
+    "country": "Россия",
+    "kennel": "",
+    "father": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+    "mother": "DAN-STAR-KOM KIMIKO AKEMI",
+    "titles": [],
+    "candidates": [],
+    "tests": [],
+    "photos": [
+      "pics/medium/2553/med_61390d98b1e61.jpg"
+    ],
+    "siblings": [],
+    "children": [],
+    "ancestors": [
+      {
+        "id": "65086",
+        "full": "COPPERDOTS FUKU NO KAMI NO HANDZIMEMASITE",
+        "slot": 2
+      },
+      {
+        "id": "68301",
+        "full": "DAN-STAR-KOM KIMIKO AKEMI",
+        "slot": 3
+      },
+      {
+        "id": "63550",
+        "full": "KYUURYUOU GO NOTO HEISEIAN",
+        "slot": 4
+      },
+      {
+        "id": "65087",
+        "full": "COPPERDOTS CALIFORNIA DREAMIN",
+        "slot": 5
+      },
+      {
+        "id": "63595",
+        "full": "ASO NO RYUUOU GO TAKAYUUSOU",
+        "slot": 6
+      },
+      {
+        "id": "67592",
+        "full": "DAN-STAR-KOM VALENSIA SUPER STAR",
+        "slot": 7
+      },
+      {
+        "id": "63551",
+        "full": "HIBIKI GO HAKUSAN YOSHINOSOU",
+        "slot": 8
+      },
+      {
+        "id": "63554",
+        "full": "SAKURYURIHIME GO DENEN KAWASAKISOU",
+        "slot": 9
+      },
+      {
+        "id": "63714",
+        "full": "HIROSE NO SHOUGUN GO ENSHUU HIROSESOU",
+        "slot": 10
+      },
+      {
+        "id": "63555",
+        "full": "SHIZUKU GO YAMATO SHINZANSOU",
+        "slot": 11
+      },
+      {
+        "id": "63596",
+        "full": "TSUKASA NO RYUUOU GO SUNANUMA TAKAYUUSOU",
+        "slot": 12
+      },
+      {
+        "id": "63597",
+        "full": "TAKAYUU NO SATSUKI GO TAKAYUUSOU",
+        "slot": 13
+      },
+      {
+        "id": "63836",
+        "full": "ERABOR LAZER",
+        "slot": 14
+      },
+      {
+        "id": "63720",
+        "full": "KABUKI DIDI GIORGI",
+        "slot": 15
+      },
+      {
+        "id": "63552",
+        "full": "TETSUICHI GO NOTO HEISEIAN",
+        "slot": 16
+      },
+      {
+        "id": "63553",
+        "full": "TAMA GO NOTO HEISEIAN",
+        "slot": 17
+      },
+      {
+        "id": "63564",
+        "full": "KOMAZAKURA GO SURUGAA USHIOSOU",
+        "slot": 18
+      },
+      {
+        "id": "63565",
+        "full": "BENIYURI GO AKISOU",
+        "slot": 19
+      },
+      {
+        "id": "63715",
+        "full": "RETSU NO MABATAKI GO ENSHUU HIROSESOU",
+        "slot": 20
+      },
+      {
+        "id": "63716",
+        "full": "HIROSE NO AYAME GO ENSHUU HIROSESOU",
+        "slot": 21
+      },
+      {
+        "id": "63556",
+        "full": "YAMASHIRO NO RYUUKO GO KYOUTO DAIGO KENSHA",
+        "slot": 22
+      },
+      {
+        "id": "63557",
+        "full": "OKINA NO MAIHIME GO YAMATO SHINZANSOU",
+        "slot": 23
+      },
+      {
+        "id": "63852",
+        "full": "KOKURYUU GO DERUOGAWA",
+        "slot": 24
+      },
+      {
+        "id": "63853",
+        "full": "KUON NO TAMAOU GO KUONSOU",
+        "slot": 25
+      },
+      {
+        "id": "63854",
+        "full": "WAKANAMI NO KOKURYUU GO WAKANAMISOU",
+        "slot": 26
+      },
+      {
+        "id": "63855",
+        "full": "TAKAYUU NO SUZUKA GO TAKAYUUSOU",
+        "slot": 27
+      },
+      {
+        "id": "63652",
+        "full": "HI-JINX MMM MMM GOOD",
+        "slot": 28
+      },
+      {
+        "id": "63745",
+        "full": "ICY-ITADAKI OSAKA",
+        "slot": 29
+      },
+      {
+        "id": "63722",
+        "full": "KIMONO DEL BIAGIO",
+        "slot": 30
+      },
+      {
+        "id": "63723",
+        "full": "GINNIE DEL BIAGIO",
+        "slot": 31
+      }
+    ],
+    "updated": "2021-09-08"
+  },
+  {
+    "id": "70009",
+    "full": "SNEZHNYI ANGEL YUKIKO",
+    "breed": "Сиба",
+    "birth": "2016-02-06",
+    "sex": "Кобель",
+    "color": "Рыжий",
+    "residence": "Россия",
+    "country": "Россия",
+    "kennel": "SNEZHNYI ANGEL",
+    "father": "P-TANAKA S AKULOVOY GORI",
+    "mother": "OMITSU SNEZHNYI ANGEL",
+    "titles": [
+      "JUN CH RUSSIA. CH RUSSIA. CH RKF, GRAND CH RUS, CH CLUB, VETERAN CH RUS, VETERAN CH RKF"
+    ],
+    "candidates": [],
+    "tests": [
+      "GM1 0/0, GM2 0/0"
+    ],
+    "photos": [
+      "pics/medium/2292/med_5b0faeba4881b.jpg",
+      "pics/medium/2292/med_66d2f3d73a609.jpg"
+    ],
+    "siblings": [
+      {
+        "id": "69889",
+        "full": "SNEZHNYI ANGEL YUCHI"
+      },
+      {
+        "id": "69097",
+        "full": "SNEZHNYI ANGEL YUTAKA"
+      },
+      {
+        "id": "79731",
+        "full": "SNEZHNYI ANGEL Z'RAYTARO"
+      },
+      {
+        "id": "73040",
+        "full": "SNEZHNYI ANGEL Z'RINKAN"
+      }
+    ],
+    "children": [
+      {
+        "id": "82138",
+        "full": "ASHALAN AGASS OBAYASY"
+      },
+      {
+        "id": "82136",
+        "full": "ASHALAN AGASS ONIKISU"
+      },
+      {
+        "id": "82137",
+        "full": "ASHALAN AGASS ONOMITI"
+      }
+    ],
+    "ancestors": [
+      {
+        "id": "65677",
+        "full": "P-TANAKA S AKULOVOY GORI",
+        "slot": 2
+      },
+      {
+        "id": "65675",
+        "full": "OMITSU SNEZHNYI ANGEL",
+        "slot": 3
+      },
+      {
+        "id": "65957",
+        "full": "SUZUTENRYUU GO BINGO KAMISHIMASOU",
+        "slot": 4
+      },
+      {
+        "id": "65956",
+        "full": "MIU GO KANAGAWA SHIRAI",
+        "slot": 5
+      },
+      {
+        "id": "63731",
+        "full": "HANDZIMEMESITE YAKURIU",
+        "slot": 6
+      },
+      {
+        "id": "65953",
+        "full": "ZHARASU S AKULOVOY GORI",
+        "slot": 7
+      },
+      {
+        "id": "65958",
+        "full": "TENSHOURIKI GO FUDOUGATAKI KENSHA",
+        "slot": 8
+      },
+      {
+        "id": "65959",
+        "full": "MISUZU GO IZUMISOU",
+        "slot": 9
+      },
+      {
+        "id": "65105",
+        "full": "KAITO GO KANAGAWA SHIRAI",
+        "slot": 10
+      },
+      {
+        "id": "65960",
+        "full": "SHIORI GO KANAGAWA SHIRAI",
+        "slot": 11
+      },
+      {
+        "id": "63274",
+        "full": "VORMUND TO RUSSIA WITH LOVE",
+        "slot": 12
+      },
+      {
+        "id": "63270",
+        "full": "AISITE IMASSKI DES",
+        "slot": 13
+      },
+      {
+        "id": "63162",
+        "full": "WAGLER DEL BIAGIO",
+        "slot": 14
+      },
+      {
+        "id": "63662",
+        "full": "OHIANA DEL BIAGIO",
+        "slot": 15
+      },
+      {
+        "id": "65961",
+        "full": "HOUNEN GO FUDOUGATAKI KENSHA",
+        "slot": 16
+      },
+      {
+        "id": "65962",
+        "full": "FUJITOYOHIME GO FUDOUGATAKI KENSHA",
+        "slot": 17
+      },
+      {
+        "id": "66555",
+        "full": "TENKAI GO DAITOU KURANOSOU",
+        "slot": 18
+      },
+      {
+        "id": "66556",
+        "full": "KAZUHIME GO IZUMISOU",
+        "slot": 19
+      },
+      {
+        "id": "64998",
+        "full": "HACHIYA GO KANAGAWA SHIRAI",
+        "slot": 20
+      },
+      {
+        "id": "65963",
+        "full": "SHIZUKA GO KANAGAWA SHIRAI",
+        "slot": 21
+      },
+      {
+        "id": "65001",
+        "full": "YATSUFUSA GO KANAGAWA SHIRAI",
+        "slot": 22
+      },
+      {
+        "id": "66370",
+        "full": "KAI NO SUZUME GO TAKATADASOU",
+        "slot": 23
+      },
+      {
+        "id": "63196",
+        "full": "NAKAYU GO KAZUSA NAKANOSOW",
+        "slot": 24
+      },
+      {
+        "id": "63275",
+        "full": "VORMUND KIWI SPIRIT",
+        "slot": 25
+      },
+      {
+        "id": "63167",
+        "full": "KAZAKOSHI NO BENIKAZE GO YOKOHAMA ATSUMI",
+        "slot": 26
+      },
+      {
+        "id": "63170",
+        "full": "VORMUND I'M BIBA",
+        "slot": 27
+      },
+      {
+        "id": "63164",
+        "full": "NARIAKI-GO DEL BIAGIO",
+        "slot": 28
+      },
+      {
+        "id": "63173",
+        "full": "PIGMY DEL BIAGIO",
+        "slot": 29
+      },
+      {
+        "id": "63164",
+        "full": "NARIAKI-GO DEL BIAGIO",
+        "slot": 30
+      },
+      {
+        "id": "63663",
+        "full": "ALQANTARAN L'OMBRA DELLA LUNA",
+        "slot": 31
+      }
+    ],
+    "updated": "2024-08-31"
+  }
+]
