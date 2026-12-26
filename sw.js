@@ -1,0 +1,1 @@
+import{t}from"./assets/local-file-zkEDYfve.js";self.addEventListener(`install`,t=>t.waitUntil(self.skipWaiting())),self.addEventListener(`activate`,t=>t.waitUntil(self.clients.claim())),self.addEventListener(`fetch`,e=>{let n=new URL(e.request.url);e.request.method===`GET`&&n.origin===self.location.origin&&n.pathname===`/api/file`&&e.respondWith(t(n.href))});
