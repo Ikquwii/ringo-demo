@@ -8,11 +8,13 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 
-def _text(value, required=True):
+def _text(value, required=True, *, dog_name=False):
     if not isinstance(value, str):
         raise ValueError("Text expected")
     value = " ".join(value.split())
-    if (required and not value) or len(value) > 250 or re.search(r"[@<>]|https?://|\d{7,}", value):
+    # A standalone @ may be part of a registered dog name.
+    checked = value.replace(" @ ", " ") if dog_name else value
+    if (required and not value) or len(value) > 250 or re.search(r"[@<>]|https?://|\d{7,}", checked):
         raise ValueError("Invalid public field")
     return value
 
@@ -28,7 +30,7 @@ def _fields(row, section):
     number = str(row["number"])
     if not re.fullmatch(r"[0-9]{1,6}", number):
         raise ValueError("Invalid catalogue number")
-    dog = dict(number=number, name=_text(row["name"]), breed=breed)
+    dog = dict(number=number, name=_text(row["name"], dog_name=True), breed=breed)
     if section == "results":
         titles = row.get("titles", [])
         if not isinstance(titles, list):

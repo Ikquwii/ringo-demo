@@ -112,8 +112,8 @@ def _catalogue(show_id, cache, event):
             if number in dogs:
                 raise ValueError("Duplicate catalogue number")
             dogs[number] = dict(number=number, name=name, breed=breed)
-        if counts and scheduled == counts:
-            event["schedule"] = schedule
+    if counts and scheduled == counts:
+        event["schedule"] = schedule
     actual = Counter(row["breed"].casefold() for row in dogs.values())
     if counts and actual == counts:
         event["participants"] = list(dogs.values())
