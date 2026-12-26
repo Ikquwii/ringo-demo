@@ -131,7 +131,7 @@ def _results(show_id, dogs, cache):
                 raise ValueError(f"Unexpected result number {number}")
             seen.add(number)
             grade = _text(tr.select_one(".result-assessment"))
-            titles = [item.strip() for item in _text(tr.select_one(".result-titles")).split(",") if item.strip()]
+            titles = [item.strip() for item in _text(tr.select_one(".result-titles")).split(",") if item.strip() not in ("", "~")]
             if grade or titles:
                 rows.append(dict(dogs[number], grade=grade, titles=titles))
     if seen != dogs.keys():
