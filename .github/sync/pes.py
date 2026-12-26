@@ -1,11 +1,13 @@
 """Public PesIQ announcements. The forum index exposes titles and region tags."""
 
+import logging
 import re
 from datetime import date, datetime, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from http.client import HTTPException
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree
 
 BASE = "https://pesiq.ru/forum/"
 MONTHS = "января февраля марта апреля мая июня июля августа сентября октября ноября декабря".split()
@@ -85,6 +87,22 @@ def _index(page):
     return index.topics, today
 
 
+def _rss():
+    url = BASE + "external.php?type=RSS2&forumids=7"
+    with urlopen(Request(url, headers={"User-Agent": "RINGO/1.0"}), timeout=12) as response:
+        body = response.read(2_000_000).decode("cp1251")
+    channel = ElementTree.fromstring(body).find("channel")
+    today = parsedate_to_datetime(channel.findtext("lastBuildDate")).date()
+    topics = {}
+    for item in channel.findall("item"):
+        link = item.findtext("guid", "")
+        match = re.fullmatch(re.escape(BASE) + r"showthread\.php\?t=(\d+)", link)
+        title = item.findtext("title", "")
+        if match and title:
+            topics[match[1]] = (" ".join(title.split()), "")
+    return topics, today
+
+
 def collect(previous: list) -> list[dict]:
     events = {(item["url"], item["date"]): item for item in previous}
     checked = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -93,8 +111,17 @@ def collect(previous: list) -> list[dict]:
     for page in (1, 2):
         try:
             topics, today = _index(page)
-        except (OSError, ValueError, KeyError, HTTPException):
-            break
+            if not topics:
+                raise ValueError("Empty forum index")
+        except (OSError, ValueError, KeyError, HTTPException) as error:
+            logging.warning("PesIQ index page %s: %s", page, error)
+            if page != 1:
+                break
+            try:
+                topics, today = _rss()
+            except (OSError, ValueError, KeyError, HTTPException, ElementTree.ParseError, AttributeError) as error:
+                logging.warning("PesIQ RSS: %s", error)
+                break
         for number, (title, region) in topics.items():
             if number in seen:
                 continue
