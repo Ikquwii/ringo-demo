@@ -77,6 +77,8 @@ def _event(row, old, checked):
     breeds = [_public(item.get("name")) for item in row.get("breeds", [])]
     groups = sorted({int(x) for x in re.findall(r"\b(10|[1-9])\s*гр\.", rank, re.I)})
     entry.update(rank=rank, groups=groups, breed=", ".join(filter(None, breeds)))
+    if isinstance(row.get("judges"), str):
+        entry["judges"] = list(dict.fromkeys(filter(None, map(_public, row["judges"].split(",")))))
     if row.get("type_id") == 3:
         entry["kind"] = "mono"
     elif groups:
@@ -109,11 +111,11 @@ def _event(row, old, checked):
     return entry
 
 
-def _calendar(output, now, checked):
+def _calendar(output, now, checked, assignments_only=False):
     params = dict(TypeIds=[1, 2, 3, 8], DateFrom=now.date(),
                   DateTo=now.date() + timedelta(days=90), sortType=4, ElementCount=250)
     offset = 1
-    for _ in range(10):
+    for _ in range(20):
         url = CALENDAR + "?" + urlencode(dict(params, StartElement=offset), doseq=True)
         page = json.loads(_get(url))
         if page.get("returnCode", 200) != 200:
@@ -126,6 +128,8 @@ def _calendar(output, now, checked):
             try:
                 if type(row["id"]) is int and row["id"] > 0:
                     key = str(row["id"])
+                    if assignments_only and not row.get("judges") and key not in output:
+                        continue
                     output[key] = _event(row, output.get(key, {}), checked)
             except (ValueError, KeyError, TypeError, IndexError, AttributeError):
                 continue
@@ -303,6 +307,9 @@ def collect(previous: dict) -> dict:
     checked = now.isoformat(timespec="seconds")
     try:
         _calendar(output, now, checked)
+        # Recheck one additional quarter per run without fetching the entire year every six hours.
+        quarter = 1 + (now.date().toordinal() * 4 + now.hour // 6) % 3
+        _calendar(output, now + timedelta(days=quarter * 90), checked, assignments_only=True)
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         pass
     _sync(output, checked)
