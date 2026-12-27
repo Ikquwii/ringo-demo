@@ -72,13 +72,13 @@ async function lookup(full: string, strict = false) {
 }
 
 export default {
-  async fetch(request: Request, env: { COMMUNITY: DurableObjectNamespace }, ctx: ExecutionContext) {
+  async fetch(request: Request, env: { COMMUNITY: DurableObjectNamespace, OWNERSHIP_ADMIN?: string }, ctx: ExecutionContext) {
     const url = new URL(request.url)
     const caller = request.headers.get("Origin")
     if (caller && !["https://ikquwii.github.io", "http://127.0.0.1:4419"].includes(caller)) {
       return new Response(null, { status: 403 })
     }
-    if (url.pathname === "/community") {
+    if (url.pathname === "/community" || url.pathname === "/ownership") {
       return community(request, env.COMMUNITY, async (breed, name, checkPhoto) => {
         const key = breed + "|" + name
         const full = names.get(key)
@@ -90,7 +90,7 @@ export default {
           if (existing) return 409
         }
         return 200
-      })
+      }, env.OWNERSHIP_ADMIN)
     }
     const shiba = url.pathname === "/shiba"
     if ((!shiba && url.pathname !== "/portrait") || request.method !== "GET") return new Response(null, { status: 404 })

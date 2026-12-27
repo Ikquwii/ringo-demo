@@ -1,34 +1,18 @@
 import { DurableObject } from "cloudflare:workers"
 import { registryKey } from "./registryKey.mjs"
+import { ownership, ownershipRequest, approvedOwner, readBody, hex, ownerHash } from "./ownership"
 
 const limit = 500000
-const bearer = /^Bearer ([a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12})$/i
-
-async function readPhoto(request: Request) {
-  if (!request.body || Number(request.headers.get("Content-Length")) > limit) return null
-  const reader = request.body.getReader()
-  const buffer = new Uint8Array(limit)
-  let length = 0
-  for (;;) {
-    const { value, done } = await reader.read()
-    if (done) return buffer.buffer.slice(0, length)
-    if (length + value.length > limit) {
-      await reader.cancel()
-      return null
-    }
-    buffer.set(value, length)
-    length += value.length
-  }
-}
-
 export async function community(
   request: Request,
   objects: DurableObjectNamespace,
   check: (breed: string, name: string, photo: boolean) => Promise<number>,
+  admin?: string,
 ) {
+  const isOwnership = new URL(request.url).pathname === "/ownership"
   const headers = {
     "Access-Control-Allow-Origin": request.headers.get("Origin") ?? "https://ikquwii.github.io",
-    "Access-Control-Allow-Methods": "GET, PUT, DELETE, OPTIONS",
+    "Access-Control-Allow-Methods": isOwnership ? "POST, OPTIONS" : "GET, PUT, DELETE, OPTIONS",
     "Access-Control-Allow-Headers": "Authorization, Content-Type, X-Photo-Consent, If-None-Match",
     "Access-Control-Expose-Headers": "ETag",
     "Cache-Control": "no-store",
@@ -38,7 +22,7 @@ export async function community(
   const empty = (status: number) => new Response(null, { status, headers })
   const method = request.method
   if (method === "OPTIONS") return empty(204)
-  if (!["GET", "PUT", "DELETE"].includes(method)) return empty(405)
+  if (isOwnership ? method !== "POST" : !["GET", "PUT", "DELETE"].includes(method)) return empty(405)
   const params = new URL(request.url).searchParams
   const name = params.get("name") ?? ""
   const breed = params.get("breed") ?? ""
@@ -54,21 +38,26 @@ export async function community(
     }
     const target = objects.get(objects.idFromName(breed + "|" + name))
     const internal = new Headers()
-    let body: ArrayBuffer | undefined
-    if (method === "GET") {
+    let body: ArrayBuffer | string | undefined
+    if (isOwnership) {
+      const result = await ownershipRequest(request, admin)
+      if (typeof result === "number") return empty(result)
+      body = JSON.stringify(result)
+    } else if (method === "GET") {
       internal.set("If-None-Match", request.headers.get("If-None-Match") ?? "")
     } else {
-      const token = bearer.exec(request.headers.get("Authorization") ?? "")?.[1]
-      if (!token) return empty(403)
-      const owner = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(token.toLowerCase()))
-      internal.set("X-Owner", hex(owner))
+      const owner = await ownerHash(request.headers.get("Authorization") ?? "")
+      if (!owner) return empty(403)
+      internal.set("X-Owner", owner)
     }
     if (method === "PUT") {
       if (request.headers.get("X-Photo-Consent") !== "1") return empty(403)
       if (request.headers.get("Content-Type")?.toLowerCase() !== "image/jpeg") return empty(415)
-      const photo = await readPhoto(request)
+      const photo = await readBody(request, limit)
       if (!photo) return empty(413)
       if (!validJpeg(new Uint8Array(photo))) return empty(400)
+      const permission = await target.fetch("https://photo.internal/", { method: "HEAD", headers: internal })
+      if (permission.status !== 204) return empty(permission.status)
       const source = await check(breed, name, true)
       if (source !== 200) return empty(source)
       internal.set("ETag", '"' + hex(await crypto.subtle.digest("SHA-256", photo)) + '"')
@@ -86,14 +75,15 @@ export async function community(
   }
 }
 
-function hex(bytes: ArrayBuffer) {
-  return Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, "0")).join("")
-}
-
 export class CommunityPhoto extends DurableObject {
+  async alarm() {
+    await ownership(this.ctx.storage)
+  }
+
   async fetch(request: Request) {
     const sql = this.ctx.storage.sql
     const empty = (status: number) => new Response(null, { status })
+    if (request.method === "POST") return ownership(this.ctx.storage, await request.json())
     sql.exec("CREATE TABLE IF NOT EXISTS photo (id INTEGER PRIMARY KEY, owner TEXT, etag TEXT, jpeg BLOB)")
     if (request.method === "GET") {
       const row = sql.exec<{ etag: string, jpeg: ArrayBuffer }>("SELECT etag, jpeg FROM photo WHERE id = 1").toArray()[0]
@@ -107,6 +97,7 @@ export class CommunityPhoto extends DurableObject {
     }
     const owner = request.headers.get("X-Owner")
     if (!owner) return empty(403)
+    if (request.method === "HEAD") return empty(approvedOwner(sql) === owner ? 204 : 403)
     if (request.method === "DELETE") {
       const current = sql.exec("SELECT owner FROM photo WHERE id = 1").toArray()[0]
       if (current && current.owner !== owner) return empty(403)
@@ -118,8 +109,8 @@ export class CommunityPhoto extends DurableObject {
     const etag = request.headers.get("ETag")!
     // Read and write in the same synchronous turn after all asynchronous work.
     const current = sql.exec("SELECT owner, etag FROM photo WHERE id = 1").toArray()[0]
-    if (current && current.owner !== owner) return empty(409)
-    if (current?.etag !== etag) {
+    if (approvedOwner(sql) !== owner) return empty(403)
+    if (current?.owner !== owner || current?.etag !== etag) {
       sql.exec("INSERT OR REPLACE INTO photo VALUES (1, ?, ?, ?)", owner, etag, jpeg)
     }
     return new Response(null, { status: current ? 200 : 201, headers: { ETag: etag } })
